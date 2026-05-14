@@ -1,8 +1,57 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
-theme: just-the-docs
-
+title: FxRPG
+description: >- # this makes it ignore newlines until the next parameter.
+  Free and open source simulation focused Role Playing Game
+# Sets the base URL for the site for github, it is the one currently in.
 url: https://just-the-docs.github.io
-
+twitter_username: https://x.com/puchihaku
+github_username: https://github.com/undostrescuatro
+logo: "/assets/icon.png"
+# sets an auxiliary link for the repository
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Template Repository: https://github.com/undostrescuatro/FXRPG
+
+# Sets the theme
+theme: just-the-docs
+# Dark collor scheme
+color_scheme: dark
+
+# Custom callouts for the documentation
+callouts:
+  warning:
+    title: Warning
+    color: red
+  note:
+    title: Note
+    color: blue
+  example:
+    title: Example
+    color: yellow
+
+# Default values for filepaths
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+#  - scope:
+#      path: ""
+#      type: "posts"
+#    values:
+#      layout: "posts"
+
+# math rendering
+# math:
+#   engine: mathjax
+#   mathjax:
+#     config: TeX-AMS_HTML-full
+
+# Custom Jekyll collections
+#collections:
+#  # Define a collection named "rules", its documents reside in the "_rules" directory
+#  rules:
+#    permalink: "/:collection/:path/"
+#    output: true
+#  posts:
+#    permalink: "/:collection/:path/"
+#    output: true
