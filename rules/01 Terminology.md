@@ -4,46 +4,43 @@ parent: Rules
 nav_order: 1
 ---
 
-# FxRPG Terminology
-
 ## Table of Contents
 
-- [FxRPG Terminology](#fxrpg-terminology)
-  - [Table of Contents](#table-of-contents)
-  - [General Terminology](#general-terminology)
-  - [Chronicle](#chronicle)
-  - [Player](#player)
-  - [Referee](#referee)
-  - [Game Terminology](#game-terminology)
-    - [Rating](#rating)
-    - [SpecialFx](#specialfx)
-    - [Tilde Notation](#tilde-notation)
-  - [Dice Terminology](#dice-terminology)
-    - [Dice](#dice)
-    - [Roll](#roll)
-    - [Modifiers](#modifiers)
-    - [Dice Bonus-Penalty](#dice-bonus-penalty)
-    - [Fumble](#fumble)
-    - [Edge Dice](#edge-dice)
-  - [Character Terminology](#character-terminology)
-    - [Player Character](#player-character)
-    - [Non-Player Character](#non-player-character)
-    - [Points](#points)
-    - [Primary Attributes](#primary-attributes)
-      - [Creativity Vs Knowledge](#creativity-vs-knowledge)
-    - [Action Mode Attributes](#action-mode-attributes)
-    - [Skills](#skills)
-      - [Skill Groups](#skill-groups)
-      - [Skill Complexity](#skill-complexity)
-  - [Machine Terminology](#machine-terminology)
-    - [Machine Attributes](#machine-attributes)
-    - [Equipment Attributes](#equipment-attributes)
+- [Table of Contents](#table-of-contents)
+- [General Terminology](#general-terminology)
+- [Chronicle](#chronicle)
+- [Player](#player)
+- [Referee](#referee)
+- [Game Terminology](#game-terminology)
+  - [Rating](#rating)
+  - [SpecialFx](#specialfx)
+  - [Tilde Notation](#tilde-notation)
+- [Dice Terminology](#dice-terminology)
+  - [Dice](#dice)
+  - [Roll](#roll)
+  - [Modifiers](#modifiers)
+  - [Dice Bonus-Penalty](#dice-bonus-penalty)
+  - [Fumble](#fumble)
+  - [Edge Dice](#edge-dice)
+- [Character Terminology](#character-terminology)
+  - [Player Character](#player-character)
+  - [Non-Player Character](#non-player-character)
+  - [Points](#points)
+  - [Primary Attributes](#primary-attributes)
+    - [Creativity Vs Knowledge](#creativity-vs-knowledge)
+  - [Action Mode Attributes](#action-mode-attributes)
+  - [Skills](#skills)
+    - [Skill Groups](#skill-groups)
+    - [Skill Complexity](#skill-complexity)
+- [Machine Terminology](#machine-terminology)
+  - [Machine Attributes](#machine-attributes)
+  - [Equipment Attributes](#equipment-attributes)
 
 ## General Terminology
 
 ## Chronicle
 
-A chronicle is the game as it is being run and played. Do not think of the game as a game for making stories, but as a game that after is played, the played annecdotes become the story.
+A chronicle is the game as it is being run and played. Do not think of the game as a game for making stories, but as a game that after is played, the played anecdotes become the story.
 
 ## Player
 
@@ -212,7 +209,7 @@ Action Mode attributes are used in situations of threat and harm. They behave ac
 | Character Attributes | Acronym | Description                                                  |
 | -------------------- | ------- | ------------------------------------------------------------ |
 | Action Penalty       | AP      | Penalties caused by damage                                   |
-| Deadlift             | BL      | Basic Dead-Lift capacity                                     |
+| Dead-Lift            | DL      | Basic Dead-Lift capacity                                     |
 | Evasion              | EVA     | Predicting attacks and moving accordingly                    |
 | Initiative           | INI     | Speed of reaction and adjustment to unforeseen circumstances |
 

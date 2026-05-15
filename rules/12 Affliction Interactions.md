@@ -4,24 +4,21 @@ parent: Rules
 nav_order: 12
 ---
 
-# Afflictions
-
 ## Table of Contents
 
-- [Afflictions](#afflictions)
-  - [Table of Contents](#table-of-contents)
-  - [Fitness Afflictions](#fitness-afflictions)
-  - [Constitution Afflictions](#constitution-afflictions)
-  - [Focus Afflictions](#focus-afflictions)
-  - [Instinct Afflictions](#instinct-afflictions)
-  - [Addiction](#addiction)
-  - [Dependency Tests](#dependency-tests)
-  - [Aging](#aging)
-  - [Example Afflictions](#example-afflictions)
-    - [Coma](#coma)
-  - [Mechanical Afflictions](#mechanical-afflictions)
-    - [Overheating](#overheating)
-    - [Random Shutdown](#random-shutdown)
+- [Table of Contents](#table-of-contents)
+- [Fitness Afflictions](#fitness-afflictions)
+- [Constitution Afflictions](#constitution-afflictions)
+- [Focus Afflictions](#focus-afflictions)
+- [Instinct Afflictions](#instinct-afflictions)
+- [Addiction](#addiction)
+- [Dependency Tests](#dependency-tests)
+- [Aging](#aging)
+- [Example Afflictions](#example-afflictions)
+  - [Coma](#coma)
+- [Mechanical Afflictions](#mechanical-afflictions)
+  - [Overheating](#overheating)
+  - [Random Shutdown](#random-shutdown)
 
 Sometimes internal or external elements impair how a character or machine functions. In FxRPG, these conditions are called Afflictions.
 
@@ -88,7 +85,7 @@ On a Trauma Test caused by Fatigue:
 
 - Light: Shakes fever and nausea.
 - Heavy: Incapacitating shakes, fever, and nausea for the duration of a workday time-frame (2d6 hours).
-- Critical: Deadly fever and convulsions for the duration of a full day time-frame (4d6 hours).
+- Critical: Deadly fever and convulsions for the duration of a full day time frame (4d6 hours).
 - Fumbles: Counts as a MoF of 10 and the character goes into Shock Trauma.
 
 These wounds remain and only start their healing process if the character engages in the substance they are dependent on.

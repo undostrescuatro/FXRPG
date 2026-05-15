@@ -4,79 +4,76 @@ parent: Rules
 nav_order: 5
 ---
 
-# Character Physical Interactions
-
 ## Table of Contents
 
-- [Character Physical Interactions](#character-physical-interactions)
-  - [Table of Contents](#table-of-contents)
-  - [Perception and Senses](#perception-and-senses)
-    - [Understanding What Was Sensed](#understanding-what-was-sensed)
-  - [Vision](#vision)
-  - [Hearing](#hearing)
-  - [Taste, Smell, and Touch](#taste-smell-and-touch)
-  - [Detecting and Concealment](#detecting-and-concealment)
-    - [Requirements for Detection](#requirements-for-detection)
-    - [Obscurement](#obscurement)
-    - [Detection and Concealment](#detection-and-concealment)
-      - [Machine Detection](#machine-detection)
-        - [Increasing Sensor Range](#increasing-sensor-range)
-        - [Sensors Array](#sensors-array)
-        - [Underwater Sensors](#underwater-sensors)
-  - [Size and Distance Rating](#size-and-distance-rating)
-  - [Readying Objects for Use](#readying-objects-for-use)
-  - [Facing](#facing)
-  - [Postures](#postures)
-    - [Static Postures](#static-postures)
-    - [Dynamic Postures](#dynamic-postures)
-  - [Ground Movement](#ground-movement)
-    - [Speed](#speed)
-      - [Defining Top Speed](#defining-top-speed)
-      - [Crawling](#crawling)
-      - [Walking](#walking)
-      - [Jogging](#jogging)
-      - [Running](#running)
-      - [Sprinting](#sprinting)
-      - [Adjustment](#adjustment)
-      - [Reverse](#reverse)
-      - [Acceleration and Sprinting](#acceleration-and-sprinting)
-      - [Turning at High Speeds](#turning-at-high-speeds)
-  - [Personal Space](#personal-space)
-  - [Invading the Personal Space](#invading-the-personal-space)
-    - [Avoiding](#avoiding)
-    - [Colliding](#colliding)
-    - [Shoving](#shoving)
-  - [Climbing](#climbing)
-    - [Surface Modifiers](#surface-modifiers)
-    - [Losing Your Grip](#losing-your-grip)
-    - [Regaining Your Grip](#regaining-your-grip)
-    - [Hanging](#hanging)
-    - [Climbing During Combat](#climbing-during-combat)
-    - [Catching Yourself](#catching-yourself)
-  - [Digging, Picking, and Shoveling](#digging-picking-and-shoveling)
-  - [Hiking](#hiking)
-    - [Weather Effect on Hiking](#weather-effect-on-hiking)
-  - [Falling](#falling)
-    - [Impact Surfaces](#impact-surfaces)
-    - [Gear against falling](#gear-against-falling)
-  - [Jumping](#jumping)
-  - [Swimming](#swimming)
-    - [Going Underwater](#going-underwater)
-    - [Going Above Water](#going-above-water)
-    - [Floating](#floating)
-    - [Swimming During Combat](#swimming-during-combat)
-    - [Saving another Swimmer](#saving-another-swimmer)
-  - [Holding Your Breath](#holding-your-breath)
-    - [Drowning](#drowning)
-  - [Lifting, Dragging, and Carrying Capacity](#lifting-dragging-and-carrying-capacity)
-    - [Encumbrance](#encumbrance)
-    - [Bulk Rating Encumbrance](#bulk-rating-encumbrance)
-    - [Pulling and Dragging](#pulling-and-dragging)
-    - [Moving Objects During Combat](#moving-objects-during-combat)
-  - [Throwing \& Catching](#throwing--catching)
-    - [Targeting Throws](#targeting-throws)
-    - [Hand Thrown Distances](#hand-thrown-distances)
-    - [Catching Objects](#catching-objects)
+- [Table of Contents](#table-of-contents)
+- [Perception and Senses](#perception-and-senses)
+  - [Understanding What Was Sensed](#understanding-what-was-sensed)
+- [Vision](#vision)
+- [Hearing](#hearing)
+- [Taste, Smell, and Touch](#taste-smell-and-touch)
+- [Detecting and Concealment](#detecting-and-concealment)
+  - [Requirements for Detection](#requirements-for-detection)
+  - [Obscurement](#obscurement)
+  - [Detection and Concealment](#detection-and-concealment)
+    - [Machine Detection](#machine-detection)
+      - [Increasing Sensor Range](#increasing-sensor-range)
+      - [Sensors Array](#sensors-array)
+      - [Underwater Sensors](#underwater-sensors)
+- [Size and Distance Rating](#size-and-distance-rating)
+- [Readying Objects for Use](#readying-objects-for-use)
+- [Facing](#facing)
+- [Postures](#postures)
+  - [Static Postures](#static-postures)
+  - [Dynamic Postures](#dynamic-postures)
+- [Ground Movement](#ground-movement)
+  - [Speed](#speed)
+    - [Defining Top Speed](#defining-top-speed)
+    - [Crawling](#crawling)
+    - [Walking](#walking)
+    - [Jogging](#jogging)
+    - [Running](#running)
+    - [Sprinting](#sprinting)
+    - [Adjustment](#adjustment)
+    - [Reverse](#reverse)
+    - [Acceleration and Sprinting](#acceleration-and-sprinting)
+    - [Turning at High Speeds](#turning-at-high-speeds)
+- [Personal Space](#personal-space)
+- [Invading the Personal Space](#invading-the-personal-space)
+  - [Avoiding](#avoiding)
+  - [Colliding](#colliding)
+  - [Shoving](#shoving)
+- [Climbing](#climbing)
+  - [Surface Modifiers](#surface-modifiers)
+  - [Losing Your Grip](#losing-your-grip)
+  - [Regaining Your Grip](#regaining-your-grip)
+  - [Hanging](#hanging)
+  - [Climbing During Combat](#climbing-during-combat)
+  - [Catching Yourself](#catching-yourself)
+- [Digging, Picking, and Shoveling](#digging-picking-and-shoveling)
+- [Hiking](#hiking)
+  - [Weather Effect on Hiking](#weather-effect-on-hiking)
+- [Falling](#falling)
+  - [Impact Surfaces](#impact-surfaces)
+  - [Gear Against Falling](#gear-against-falling)
+- [Jumping](#jumping)
+- [Swimming](#swimming)
+  - [Going Underwater](#going-underwater)
+  - [Going Above Water](#going-above-water)
+  - [Floating](#floating)
+  - [Swimming During Combat](#swimming-during-combat)
+  - [Saving Another Swimmer](#saving-another-swimmer)
+- [Holding Your Breath](#holding-your-breath)
+  - [Drowning](#drowning)
+- [Lifting, Dragging, and Carrying Capacity](#lifting-dragging-and-carrying-capacity)
+  - [Encumbrance](#encumbrance)
+  - [Bulk Rating Encumbrance](#bulk-rating-encumbrance)
+  - [Pulling and Dragging](#pulling-and-dragging)
+  - [Moving Objects During Combat](#moving-objects-during-combat)
+- [Throwing \& Catching](#throwing--catching)
+  - [Targeting Throws](#targeting-throws)
+  - [Hand Thrown Distances](#hand-thrown-distances)
+  - [Catching Objects](#catching-objects)
 
 ## Perception and Senses
 
@@ -154,7 +151,7 @@ Obscurement represents how terrain or environmental conditions make a target har
 
 - The total Obscurement is the sum of terrain obscurement between the Detector and the Target.
 - If elevation allows view over some of the terrain ignore it.
-- The obscurement of the terrain where the target is, cannot be ignored.
+- The Obscurement of the terrain where the target is, cannot be ignored.
 - Obscurement adds CPX to detection Test.
 - Some terrain have a CPX requirement to effectively hide in them.
 
@@ -207,7 +204,7 @@ The FxRPG system abstracts size and distance into simple categories for ease of 
 
 Distance is measured from the Origin to the Target
 
-| Rating | Narrative      | Depts         | Sizes                             | Distances   | Weights       |
+| Rating | Narrative      | Depths        | Sizes                             | Distances   | Weights       |
 | ------ | -------------- | ------------- | --------------------------------- | ----------- | ------------- |
 | 0      | Personal space | Trench        | Eye, Coin, grenade                | ~$1m$       | ~$0.5kg$      |
 | 1      | Close          | Ditch         | Neck, palm, pistol, SMG           | ~$5m$       | ~$1kg$        |
@@ -246,7 +243,7 @@ Size ratings are mostly relevant for:
 
 ## Readying Objects for Use
 
-An object is (Ready) when it is the user's hand and in a position that allows handling for effective use. If it is stored, slung, or otherwise out of hand it is not ready. readying or handling items usually require Take Time Actions. For example:
+An object is (Ready) when it is the user's hand and in a position that allows handling for effective use. If it is stored, slung, or otherwise out of hand it is not ready. Readying or handling items usually require Take Time Actions. For example:
 
 - Exchange an object: Both parties spend 1 Take Time Action, the receiver now has the item ready in their hands.
 - Pick up an object: You must be in a posture that allows reaching the object. The item becomes ready in the hand.
@@ -495,7 +492,7 @@ A character can Spend Take Time Actions to Regain grip more easily.
 
 ### Hanging
 
-If a climber has no footing it must hang by their arms. After 30 seconds + (30 seconds \* FIT + Climbing CPX) of hanging, make a Fitness Attribute test or begin to loose grip.
+If a climber has no footing it must hang by their arms. After 30 seconds + (30 seconds \* FIT + Climbing CPX) of hanging, make a Fitness Attribute test or begin to lose grip.
 
 ### Climbing During Combat
 
@@ -576,7 +573,7 @@ Falling into water:
 - Characters do not sink beyond 10 meters deep before water breaks their fall.
 - If the water is shallower than 10 meters. With the new fall distance being the distance adjusted considering the water.
 
-### Gear against falling
+### Gear Against Falling
 
 Gear meant to rescue people falling reduce the distance fallen by their rating.
 
@@ -590,7 +587,7 @@ Jumping distance is determined by the Ground Movement Speed used the turn before
 
 Jumping distance is divided by the Gravity of the Planet (1G for Earth).
 
-To jump, a character must take a Threshold 4 Personal Action Skill Test. The Skill used are the Jumping Skill for characters and Pilot Skill for Machines. The maximum movement type that contributes to jump distance depends on the Skill Complexity Level. the turn spent jumping is a Take Time Action where the character changes postures crouching and eventually jumping. if circumstances prevent them from performing these 2 movements, halve the distance.
+To jump, a character must take a Threshold 4 Personal Action Skill Test. The Skill used are the Jumping Skill for characters and Pilot Skill for Machines. The maximum movement type that contributes to jump distance depends on the Skill Complexity Level. The turn spent jumping is a Take Time Action where the character changes postures crouching and eventually jumping. If circumstances prevent them from performing these 2 movements, halve the distance.
 
 | Gear   | Distance Jumped | CPX |
 | ------ | --------------- | --- |
@@ -659,7 +656,7 @@ Combat while swimming is difficult and dangerous:
 
 Certain gear can grant bonuses to swimming speed or automatic floating at the Referee's discretion.
 
-### Saving another Swimmer
+### Saving Another Swimmer
 
 Attempting to save a drowning person is a CPX 3 Swimming Test.
 
@@ -686,27 +683,27 @@ When the time limit expires. Your character gains 1 fatigue per second of drowni
 
 ## Lifting, Dragging, and Carrying Capacity
 
-A character's physical carrying ability is based on their Deadlift, derived from their Fitness Attribute Modifier FIT using the Constitution Attribute Table CON. Use the FIT modifier and find the equivalent weight as shown on the CON table. For example, a character with a +2 CON has a Deadlift of 90kg. Use the following table to determine specific lifting and movement capabilities:
+A character's physical carrying ability is based on their Dead-Lift, derived from their Fitness Attribute Modifier FIT using the Constitution Attribute Table CON. Use the FIT modifier and find the equivalent weight as shown on the CON table. For example, a character with a +2 CON has a Dead-Lift of 90kg. Use the following table to determine specific lifting and movement capabilities:
 
-| Movement           | Capacity       | Description                                                           |
-| ------------------ | -------------- | --------------------------------------------------------------------- |
-| Dead-lift          | $Deadlift$     | Amount you can lift off the ground and hold without moving            |
-| Grab               | $0.4*Deadlift$ | Amount you can lift off the ground move about                         |
-| Push (bench press) | $0.4*Deadlift$ | Amount you can push over your chest when laying down                  |
-| Overhead Press     | $0.3*Deadlift$ | Amount you can lift over your head                                    |
-| One-handed curl    | $0.1*Deadlift$ | Amount you can pick with a single hand and raise up to your shoulders |
-| Two-handed curl    | $0.2*Deadlift$ | Amount you can pick with a single hand and raise up to your shoulders |
+| Movement           | Capacity        | Description                                                           |
+| ------------------ | --------------- | --------------------------------------------------------------------- |
+| Dead-lift          | $Dead-Lift$     | Amount you can lift off the ground and hold without moving            |
+| Grab               | $0.4*Dead-Lift$ | Amount you can lift off the ground move about                         |
+| Push (bench press) | $0.4*Dead-Lift$ | Amount you can push over your chest when laying down                  |
+| Overhead Press     | $0.3*Dead-Lift$ | Amount you can lift over your head                                    |
+| One-handed curl    | $0.1*Dead-Lift$ | Amount you can pick with a single hand and raise up to your shoulders |
+| Two-handed curl    | $0.2*Dead-Lift$ | Amount you can pick with a single hand and raise up to your shoulders |
 
 ### Encumbrance
 
 Encumbrance represents the total load distributed across a character's body.
 
-| Carrying Capacity         | Encumbrance Effect             |
-| ------------------------- | ------------------------------ |
-| $0$ to $0.5*Deadlift$     | No Penalty                     |
-| $0.51$ to $0.75*Deadlift$ | Can't move faster than jogging |
-| $0.76$ to $Deadlift$      | Can't move faster than walk    |
-| Above $Deadlift$          | Can't Walk                     |
+| Carrying Capacity          | Encumbrance Effect             |
+| -------------------------- | ------------------------------ |
+| $0$ to $0.5*Dead-Lift$     | No Penalty                     |
+| $0.51$ to $0.75*Dead-Lift$ | Can't move faster than jogging |
+| $0.76$ to $Dead-Lift$      | Can't move faster than walk    |
+| Above $Dead-Lift$          | Can't Walk                     |
 
 ### Bulk Rating Encumbrance
 
@@ -740,7 +737,7 @@ During Combat:
 - Picking objects up to your curling weight requires the Take Time Action.
 - Heavier objects require two Take Time Actions. One to get in position and one for the movement.
 - To lift an unwilling character, they must first be pinned using the Grappling rules. They can attempt to break free afterward.
-- You can shove objects weighing up to your Deadlift if you have sufficient space to move.
+- You can shove objects weighing up to your Dead-Lift if you have sufficient space to move.
 
 ## Throwing & Catching
 
@@ -751,7 +748,7 @@ Throwing launches objects towards a target, characters throwing by hand use the 
 Static points:
 
 - Make a Ranged Attack using the throwing Skill (modified normally).
-- The target has an Disabled Defense '1'.
+- The target has a Disabled Defense '1'.
 - If your total meets or exceeds the defense, the object lands on target.
 
 Moving Opponent:
@@ -773,7 +770,7 @@ This assumes a popper projectile (e.g., a stone, not a feather).
 Base throwing range:
 
 - Weight: minimum 1kg (for calculation purposes).
-- Base Range = 0.1 \* Deadlift/Weight (in meters).
+- Base Range = 0.1 \* Dead-Lift/Weight (in meters).
 
 Damage Multiplier:
 

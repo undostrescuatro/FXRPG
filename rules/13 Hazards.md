@@ -4,27 +4,24 @@ parent: Rules
 nav_order: 13
 ---
 
-# Hazards
-
 ## Table of Contents
 
-- [Hazards](#hazards)
-  - [Table of Contents](#table-of-contents)
-  - [Obscurement, Brightness, and Darkness](#obscurement-brightness-and-darkness)
-    - [Attacking Light Sources](#attacking-light-sources)
-  - [Cover](#cover)
-  - [Soft Exposure](#soft-exposure)
-  - [Harsh Exposure (Fire, Freeze, Chemical, Electricity, and High Pressure)](#harsh-exposure-fire-freeze-chemical-electricity-and-high-pressure)
-    - [🔥 Fire Exposure](#-fire-exposure)
-    - [❄️ Freeze Exposure](#️-freeze-exposure)
-    - [☣️ Chemical Exposure](#️-chemical-exposure)
-    - [⚡ Electrical Exposure](#-electrical-exposure)
-    - [💨 Exposure](#-exposure)
-  - [Oxygen](#oxygen)
-  - [Air Contamination](#air-contamination)
-  - [Low Pressure](#low-pressure)
-  - [Vacuum](#vacuum)
-  - [Radiation](#radiation)
+- [Table of Contents](#table-of-contents)
+- [Obscurement, Brightness, and Darkness](#obscurement-brightness-and-darkness)
+  - [Attacking Light Sources](#attacking-light-sources)
+- [Cover](#cover)
+- [Soft Exposure](#soft-exposure)
+- [Harsh Exposure (Fire, Freeze, Chemical, Electricity, and High Pressure)](#harsh-exposure-fire-freeze-chemical-electricity-and-high-pressure)
+  - [🔥 Fire Exposure](#-fire-exposure)
+  - [❄️ Freeze Exposure](#️-freeze-exposure)
+  - [☣️ Chemical Exposure](#️-chemical-exposure)
+  - [⚡ Electrical Exposure](#-electrical-exposure)
+  - [💨 Exposure](#-exposure)
+- [Oxygen](#oxygen)
+- [Air Contamination](#air-contamination)
+- [Low Pressure](#low-pressure)
+- [Vacuum](#vacuum)
+- [Radiation](#radiation)
 
 ## Obscurement, Brightness, and Darkness
 
@@ -88,7 +85,7 @@ If Damage exceeds the armor of a section, it creates a hole, for every multiplie
 
 | Location                  | Wall Armor |
 | ------------------------- | ---------- |
-| Decorative Walls, Drywall | 1-3~       |
+| Decorative Walls, Drywall | 1–3~       |
 | Cinder Blocks,            | 5~         |
 | Door Wood & Metal         | 7~         |
 | Behind Vehicles Chassis   | 10~        |
@@ -217,33 +214,33 @@ Chemicals include both acids and basic compounds.
 
 ### 💨 Exposure
 
-| Intensity | Example                                                 |
-| --------- | ------------------------------------------------------- |
-| 1         | 1.5 atm Slightly pressurized room; minor ear discomfort |
-| 2         | 2 atm 10m underwater (swimming pool depth)              |
-| 4         | 4 atm 30m dive noticeable ear and chest compression     |
-| 6         | 8 atm 70m dive serious Barotrauma risk                  |
-| 8         | 16 atm Deep-sea submersible failure;                    |
-| 10        | 32 atm Deep-mining collapse bones start to crack        |
-| 20        | 64 atm submersible implosion near instant death         |
-| 30        | 128 atm industrial press or reactor rupture             |
-| 40        | 256 atm Deep-trench or super-dense environment          |
-| 100       | 1000 atm abyssal trench or magical compression field    |
-| 1000      | 10000 atm super-dense reactor or gravity core           |
+| Intensity | Atmospheres | Example                                         |
+| --------- | ----------- | ----------------------------------------------- |
+| 1         | 1.5atm.     | Slightly pressurized room; minor ear discomfort |
+| 2         | 2atm.       | 10m underwater (swimming pool depth)            |
+| 4         | 4 atm.      | 30m dive noticeable ear and chest compression   |
+| 6         | 8 atm.      | 70m dive serious Barotrauma risk                |
+| 8         | 16 atm.     | Deep-sea submersible failure;                   |
+| 10        | 32 atm.     | Deep-mining collapse bones start to crack       |
+| 20        | 64 atm.     | Submersible implosion near instant death        |
+| 30        | 128 atm.    | Industrial press or reactor rupture             |
+| 40        | 256 atm.    | Deep-trench or super-dense environment          |
+| 100       | 1000 atm.   | Abyssal trench or magical compression field     |
+| 1000      | 10000 atm.  | Super-dense reactor or gravity core             |
 
-| Intensity | Example                                                      |
-| --------- | ------------------------------------------------------------ |
-| 1         | 0.9 atm Mild altitude minor shortness of breath              |
-| 2         | 0.7 atm High altitude city (~3000m)                          |
-| 4         | 0.5 atm 5500m elevation, risk of hypoxia                     |
-| 6         | 0.3 atm 10000m altitude, severe hypoxia without oxygen.      |
-| 8         | 0.2 atm near space cabin leak, loss of consciousness         |
-| 10        | 0.1 atm near vacuum exposure, rapid decompression effects    |
-| 20        | 0.05 atm high stratosphere ebullism (boiling fluids) being   |
-| 30        | 0.02 atm space Vacuum, unconscious in seconds                |
-| 40        | 0.01 atm Outer space vacuum, heavy tissue swelling, hypoxia. |
-| 100       | 0.001 deep space vacuum. Blood and gas boil instantly        |
-| 1000      | 0 atm perfect vacuum, instant decompression and freezing     |
+| Intensity | Atmosphere | Example                                             |
+| --------- | ---------- | --------------------------------------------------- |
+| 1         | 0.9atm.    | Mild altitude minor shortness of breath             |
+| 2         | 0.7atm.    | High altitude city (~3000m)                         |
+| 4         | 0.5atm.    | 5500m elevation, risk of hypoxia                    |
+| 6         | 0.3atm.    | 10000m altitude, severe hypoxia without oxygen.     |
+| 8         | 0.2atm.    | Near space cabin leak, loss of consciousness        |
+| 10        | 0.1atm.    | Near vacuum exposure, rapid decompression effects   |
+| 20        | 0.05atm.   | High stratosphere ebullism (boiling fluids) being   |
+| 30        | 0.02atm.   | Space Vacuum, unconscious in seconds                |
+| 40        | 0.01atm.   | Outer space vacuum, heavy tissue swelling, hypoxia. |
+| 100       | 0.001atm.  | Deep space vacuum. Blood and gas boil instantly     |
+| 1000      | 0atm.      | Perfect vacuum, instant decompression and freezing  |
 
 | Wound    | Effect            | Description                                                         |
 | -------- | ----------------- | ------------------------------------------------------------------- |
@@ -297,11 +294,11 @@ Fumbles: Apply one effect below the tested level.
 
 | Rads     | Th  | Onset            | Duration        | Nausea | Impairment              | Injury         |
 | -------- | --- | ---------------- | --------------- | ------ | ----------------------- | -------------- |
-| 000-100  | 1   | No               | No              | No     | No                      | No             |
-| 101-200  | 3   | 1d6 Hours        | 1 full day 4d6  | Yes    | No impairment           | Light Wound    |
-| 201-600  | 4   | 4d6 \*10 Minutes | 1 full day 4d6  | Yes    | -1 to mental attributes | Light Wound    |
-| 601-800  | 5   | 2d6 \*10 Minutes | 2 full days 8d6 | Yes    | -2 to mental attributes | Heavy Wound    |
-| 800-1000 | 6   | 1d6 \*10 Minutes | 2 full days 8d6 | Yes    | -3 to mental attributes | Critical Wound |
+| 000–100  | 1   | No               | No              | No     | No                      | No             |
+| 101–200  | 3   | 1d6 Hours        | 1 full day 4d6  | Yes    | No impairment           | Light Wound    |
+| 201–600  | 4   | 4d6 \*10 Minutes | 1 full day 4d6  | Yes    | -1 to mental attributes | Light Wound    |
+| 601–800  | 5   | 2d6 \*10 Minutes | 2 full days 8d6 | Yes    | -2 to mental attributes | Heavy Wound    |
+| 800–1000 | 6   | 1d6 \*10 Minutes | 2 full days 8d6 | Yes    | -3 to mental attributes | Critical Wound |
 | 1000<    | 6   | 1d6 \*10 Minutes | 2 full days 8d6 | Yes    | Unconsciousness         | Death          |
 
 Long term risk: every 100 rads add a 10% chance of developing cancer or a related chronic illness.

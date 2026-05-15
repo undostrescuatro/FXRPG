@@ -4,38 +4,35 @@ parent: Rules
 nav_order: 8
 ---
 
-# Machine Interactions
-
 ## Table of Contents
 
-- [Machine Interactions](#machine-interactions)
-  - [Table of Contents](#table-of-contents)
-  - [Abstracted Crew Actions](#abstracted-crew-actions)
-  - [Changing Movement Systems](#changing-movement-systems)
-  - [Towing Capacity](#towing-capacity)
-    - [Aquatic Movement](#aquatic-movement)
-  - [Underwater Movement](#underwater-movement)
-    - [Turning](#turning)
-  - [Atmospheric Movement](#atmospheric-movement)
-    - [Altitude](#altitude)
-    - [Falling and Stalling](#falling-and-stalling)
-    - [Atmospheric Maneuvers](#atmospheric-maneuvers)
-      - [Sidestep](#sidestep)
-      - [Atmospheric Turning](#atmospheric-turning)
-      - [Tight Turn](#tight-turn)
-      - [Gliding](#gliding)
-      - [Atmospheric Diving](#atmospheric-diving)
-    - [Atmospheric Pilot Fumbles](#atmospheric-pilot-fumbles)
-    - [Flying with Space Movement](#flying-with-space-movement)
-  - [Space Movement](#space-movement)
-    - [Acceleration](#acceleration)
-    - [Vectors](#vectors)
-      - [Facing](#facing)
-    - [Thrust](#thrust)
-    - [Reaction Mass](#reaction-mass)
-    - [Gravitational Effects](#gravitational-effects)
-    - [Reaching Orbit](#reaching-orbit)
-    - [Orbital Entry](#orbital-entry)
+- [Table of Contents](#table-of-contents)
+- [Abstracted Crew Actions](#abstracted-crew-actions)
+- [Changing Movement Systems](#changing-movement-systems)
+- [Towing Capacity](#towing-capacity)
+  - [Aquatic Movement](#aquatic-movement)
+- [Underwater Movement](#underwater-movement)
+  - [Turning](#turning)
+- [Atmospheric Movement](#atmospheric-movement)
+  - [Altitude](#altitude)
+  - [Falling and Stalling](#falling-and-stalling)
+  - [Atmospheric Maneuvers](#atmospheric-maneuvers)
+    - [Sidestep](#sidestep)
+    - [Atmospheric Turning](#atmospheric-turning)
+    - [Tight Turn](#tight-turn)
+    - [Gliding](#gliding)
+    - [Atmospheric Diving](#atmospheric-diving)
+  - [Atmospheric Pilot Fumbles](#atmospheric-pilot-fumbles)
+  - [Flying with Space Movement](#flying-with-space-movement)
+- [Space Movement](#space-movement)
+  - [Acceleration](#acceleration)
+  - [Vectors](#vectors)
+    - [Facing](#facing)
+  - [Thrust](#thrust)
+  - [Reaction Mass](#reaction-mass)
+  - [Gravitational Effects](#gravitational-effects)
+  - [Reaching Orbit](#reaching-orbit)
+  - [Orbital Entry](#orbital-entry)
 
 Used for engagements between mechanical entities like vehicles, mechs, drones, and any type of machine that can perform these actions if constructed that way.
 
@@ -52,7 +49,7 @@ For the sake of avoiding confusion machines will be referred by different names 
 
 ## Abstracted Crew Actions
 
-A machine can have a large crew and they can grant additional actions. For small crews each crew member gets one action related to their role in the machine. For example. a Driver drives, a gunner shoots, a loader reloads.
+A machine can have a large crew and they can grant additional actions. For small crews each crew member gets one action related to their role in the machine. For example. A Driver drives, a gunner shoots, a loader reloads.
 
 When vehicles and crews become too large, abstraction is necessary. The referee may consider these rules when combat scales with their increased time-frames is being used.
 
@@ -90,15 +87,15 @@ During the Transition:
 
 ## Towing Capacity
 
-Machines follow the same principles as character for pulling and dragging. The value of their Deadlift differs depending on their Movement type.
+Machines follow the same principles as character for pulling and dragging. The value of their Dead-Lift differs depending on their Movement type.
 
-- Ground: Deadlift = Mass.
-- Atmospheric: Deadlift = Mass\*0.5.
+- Ground: Dead-Lift = Mass.
+- Atmospheric: Dead-Lift = Mass\*0.5.
 - Space: Loaded Thrust = (Spaceship Mass \* MP)/(Spaceship Mass + Cargo Mass)
 
 Cargo must fit within the machine, or use some equipment to connect it to the machine.
 
-Space has uses no Deadlift since space has no drag. The limitations of towing are purely based on thrust to gain speed.
+Space has uses no Dead-Lift since space has no drag. The limitations of towing are purely based on thrust to gain speed.
 
 ### Aquatic Movement
 
@@ -137,7 +134,7 @@ Terrain effects are ignored for Atmospheric movement, except when attacking grou
 
 ### Falling and Stalling
 
-All Aircraft have a minimum airspeed (stall speed) that must be maintained to remain aloft. If at the end of a round an aircraft has not moved at least this amount, it begins to loose altitude equal to the difference between its current movement speed and its stall speed in MP.
+All Aircraft have a minimum airspeed (stall speed) that must be maintained to remain aloft. If at the end of a round an aircraft has not moved at least this amount, it begins to lose altitude equal to the difference between its current movement speed and its stall speed in MP.
 
 To regain control a pilot must make a Piloting Skill test with a Threshold of 1 per each turn loosing altitude.
 
@@ -202,11 +199,11 @@ Whenever a pilot fails a maneuver,
 
 The Effects are cumulative when different, if the effect is the same only apply the worst one.
 
-| Result+MoF | Effect                                      |
+| Result+DoF | Effect                                      |
 | ---------- | ------------------------------------------- |
 | 1          | Pilot stunned                               |
 | 2          | Forced sidestep left or right (1 Hex)       |
-| 3          | Aircraft sidestep left or right (MoF hexes) |
+| 3          | Aircraft sidestep left or right (DoF hexes) |
 | 4          | Loose altitude (1 level)                    |
 | 5          | Loose altitude (1d6 levels)                 |
 | 6          | Gains a Failure (light to structure)        |

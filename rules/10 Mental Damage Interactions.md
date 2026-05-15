@@ -4,31 +4,28 @@ parent: Rules
 nav_order: 10
 ---
 
-# Mental Damage Interaction
-
 ## Table of Contents
 
-- [Mental Damage Interaction](#mental-damage-interaction)
-  - [Table of Contents](#table-of-contents)
-  - [Integrity \& Damage Thresholds](#integrity--damage-thresholds)
-  - [Damage Effects](#damage-effects)
-    - [Trigger Test](#trigger-test)
-      - [Acute Stress Response (Fight, Flight, or Play Dead)](#acute-stress-response-fight-flight-or-play-dead)
-  - [Mental Action Penalties](#mental-action-penalties)
-  - [Damage Stabilization](#damage-stabilization)
-  - [Damage Destabilization](#damage-destabilization)
-  - [Damage Deterioration](#damage-deterioration)
-  - [Damage Recovery](#damage-recovery)
-    - [Without Medical Aid](#without-medical-aid)
-    - [With Medical Aid](#with-medical-aid)
-  - [Integrity Collapse](#integrity-collapse)
-    - [Mental Breakdown](#mental-breakdown)
-    - [Reality Check](#reality-check)
-  - [Mental Destruction](#mental-destruction)
-  - [Mental Armor](#mental-armor)
-    - [Mental Armor Deterioration](#mental-armor-deterioration)
-  - [Mental Damage Special Rules](#mental-damage-special-rules)
-    - [Stress](#stress)
+- [Table of Contents](#table-of-contents)
+- [Integrity \& Damage Thresholds](#integrity--damage-thresholds)
+- [Damage Effects](#damage-effects)
+  - [Trigger Test](#trigger-test)
+    - [Acute Stress Response (Fight, Flight, or Play Dead)](#acute-stress-response-fight-flight-or-play-dead)
+- [Mental Action Penalties](#mental-action-penalties)
+- [Damage Stabilization](#damage-stabilization)
+- [Damage Destabilization](#damage-destabilization)
+- [Damage Deterioration](#damage-deterioration)
+- [Damage Recovery](#damage-recovery)
+  - [Without Medical Aid](#without-medical-aid)
+  - [With Medical Aid](#with-medical-aid)
+- [Integrity Collapse](#integrity-collapse)
+  - [Mental Breakdown](#mental-breakdown)
+  - [Reality Check](#reality-check)
+- [Mental Destruction](#mental-destruction)
+- [Mental Armor](#mental-armor)
+  - [Mental Armor Deterioration](#mental-armor-deterioration)
+- [Mental Damage Special Rules](#mental-damage-special-rules)
+  - [Stress](#stress)
 
 ## Integrity & Damage Thresholds
 
@@ -89,7 +86,7 @@ Stage 2 causes the target to act irrational for a quarter-hour frame (2d6+3 minu
 
 ## Mental Action Penalties
 
-Action Penalties Stack, and apply only to rolls related to skills related to the mind, personality or perception.
+Action Penalties Stack, and apply only to rolls related to skills related to the mind, personality, or perception.
 
 Tracking Mental Damage Action Penalties is done using the Mental Health Tracker (MHT). Anxieties should be tracked individually as they heal or worsen independent of each other.
 

@@ -4,25 +4,22 @@ parent: Rules
 nav_order: 11
 ---
 
-# Machine Damage Interaction
-
 ## Table of Contents
 
-- [Machine Damage Interaction](#machine-damage-interaction)
-  - [Table of Contents](#table-of-contents)
-  - [Machine Integrity \& Damage Thresholds](#machine-integrity--damage-thresholds)
-  - [Effects of Damage](#effects-of-damage)
-    - [Structure](#structure)
-    - [Weapon Systems](#weapon-systems)
-    - [Movement](#movement)
-    - [Auxiliary Systems](#auxiliary-systems)
-    - [Fire Control](#fire-control)
-    - [Crew](#crew)
-    - [Avoiding Failure Locations](#avoiding-failure-locations)
-    - [Nonlethal Damage on Machines](#nonlethal-damage-on-machines)
-    - [Damage Tracking](#damage-tracking)
-  - [Machine Integrity Collapse](#machine-integrity-collapse)
-  - [Machine Destruction](#machine-destruction)
+- [Table of Contents](#table-of-contents)
+- [Machine Integrity \& Damage Thresholds](#machine-integrity--damage-thresholds)
+- [Effects of Damage](#effects-of-damage)
+  - [Structure](#structure)
+  - [Weapon Systems](#weapon-systems)
+  - [Movement](#movement)
+  - [Auxiliary Systems](#auxiliary-systems)
+  - [Fire Control](#fire-control)
+  - [Crew](#crew)
+  - [Avoiding Failure Locations](#avoiding-failure-locations)
+  - [Nonlethal Damage on Machines](#nonlethal-damage-on-machines)
+  - [Damage Tracking](#damage-tracking)
+- [Machine Integrity Collapse](#machine-integrity-collapse)
+- [Machine Destruction](#machine-destruction)
 
 ## Machine Integrity & Damage Thresholds
 

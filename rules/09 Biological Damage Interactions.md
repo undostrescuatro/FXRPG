@@ -4,32 +4,29 @@ parent: Rules
 nav_order: 9
 ---
 
-# Biological Damage Interaction
-
 ## Table of Contents
 
-- [Biological Damage Interaction](#biological-damage-interaction)
-  - [Table of Contents](#table-of-contents)
-  - [Integrity \& Damage Thresholds](#integrity--damage-thresholds)
-  - [Damage Effects](#damage-effects)
-    - [Trauma Test](#trauma-test)
-      - [Stunned](#stunned)
-      - [Incapacitated](#incapacitated)
-  - [Biological Action Penalties](#biological-action-penalties)
-  - [Wound Locations](#wound-locations)
-  - [Damage Stabilization](#damage-stabilization)
-  - [Damage Destabilization](#damage-destabilization)
-  - [Damage Deterioration](#damage-deterioration)
-  - [Damage Recovery](#damage-recovery)
-    - [Without Medical Aid](#without-medical-aid)
-    - [With Medical Aid](#with-medical-aid)
-  - [Integrity Collapse](#integrity-collapse)
-    - [Shock Trauma](#shock-trauma)
-    - [Resuscitation](#resuscitation)
-  - [Biological Destruction](#biological-destruction)
-  - [Biological Damage Special Rules](#biological-damage-special-rules)
-    - [Fatigue](#fatigue)
-    - [Nonlethal Damage on Biological](#nonlethal-damage-on-biological)
+- [Table of Contents](#table-of-contents)
+- [Integrity \& Damage Thresholds](#integrity--damage-thresholds)
+- [Damage Effects](#damage-effects)
+  - [Trauma Test](#trauma-test)
+    - [Stunned](#stunned)
+    - [Incapacitated](#incapacitated)
+- [Biological Action Penalties](#biological-action-penalties)
+- [Wound Locations](#wound-locations)
+- [Damage Stabilization](#damage-stabilization)
+- [Damage Destabilization](#damage-destabilization)
+- [Damage Deterioration](#damage-deterioration)
+- [Damage Recovery](#damage-recovery)
+  - [Without Medical Aid](#without-medical-aid)
+  - [With Medical Aid](#with-medical-aid)
+- [Integrity Collapse](#integrity-collapse)
+  - [Shock Trauma](#shock-trauma)
+  - [Resuscitation](#resuscitation)
+- [Biological Destruction](#biological-destruction)
+- [Biological Damage Special Rules](#biological-damage-special-rules)
+  - [Fatigue](#fatigue)
+  - [Nonlethal Damage on Biological](#nonlethal-damage-on-biological)
 
 ## Integrity & Damage Thresholds
 
@@ -82,7 +79,7 @@ Add the times together to determine the total duration.
 
 ## Biological Action Penalties
 
-AP is a penalty that applies globally to all the rolls of the affected character as the injury and pain does not let them act properly. They stacks cumulatively.
+AP is a penalty that applies globally to all the rolls of the affected character as the injury and pain does not let them act properly. They stack cumulatively.
 
 Tracking Biological Damage Action Penalties is done using the Biological Health Tracker (BHT). Wounds are tracked individually as they heal or worsen independent of each other.
 

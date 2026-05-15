@@ -4,17 +4,14 @@ parent: Rules
 nav_order: 6
 ---
 
-# Social Interactions
-
 ## Table of Contents
 
-- [Social Interactions](#social-interactions)
-  - [Table of Contents](#table-of-contents)
-  - [Introduction](#introduction)
-  - [PvP Social Actions](#pvp-social-actions)
-  - [Reaction Test](#reaction-test)
-  - [Impression Test](#impression-test)
-  - [Reaction and Impression Table](#reaction-and-impression-table)
+- [Table of Contents](#table-of-contents)
+- [Introduction](#introduction)
+- [PvP Social Actions](#pvp-social-actions)
+- [Reaction Test](#reaction-test)
+- [Impression Test](#impression-test)
+- [Reaction and Impression Table](#reaction-and-impression-table)
 
 ## Introduction
 

@@ -4,8 +4,6 @@ parent: Rules
 nav_order: 14
 ---
 
-# Special Situations
-
 ## Surprise, Confrontations, and Initiative
 
 ### Surprise
@@ -168,9 +166,9 @@ For the 1d3 rolls simply roll a 1d6 and apply the following to the result
 
 | 1d6 | Head     | Vitals |
 | --- | -------- | ------ |
-| 1-2 | Eyes     | Lungs  |
-| 3-4 | Neck     | Guts   |
-| 5-6 | Forehead | Heart  |
+| 1–2 | Eyes     | Lungs  |
+| 3–4 | Neck     | Guts   |
+| 5–6 | Forehead | Heart  |
 
 ### Avoiding Hit Locations
 
@@ -193,7 +191,7 @@ Books and data archives can serve as knowledge treasures. They grant bonus die.
 - You need a number of books of the same topic equal to the square of the desired bonus.
 - Your bonus is limited by the Skill Complexity Level.
 - The Information must have a CPX Rating equal to the desired bonus.
-- The Time taken researching equals one workday timeframe (2d6 hours) divided by the difference between Test CPX and Skill CPX.
+- The Time taken researching equals one workday time frame (2d6 hours) divided by the difference between Test CPX and Skill CPX.
 
 ## Tactical Scales
 
@@ -204,15 +202,15 @@ Scale Multiplier applies to:
 - Damage Rating (xDR)
 - Base Distance (BD)
 
-For example, a Tank's canon can reach 30 hexes and do x10 damage, in the same way a Planetary cannon can reach 30 hexes and do x10 damage. But in their respective scales they are different. A single projectile of a planetary cannon could cover several solar systems in distance and its damage able to destroy the planets that could fit thousands of tanks in them.
+For example, a Tank's canon can reach 30 hexes and do 10xDM damage, in the same way a Planetary cannon can reach 30 hexes and do 10xDM damage. But in their respective scales they are different. A single projectile of a planetary cannon could cover several solar systems in distance and its damage able to destroy the planets that could fit thousands of tanks in them.
 
 Tactical Scales
 
 | Size Range | Multiplier | Time | Movement | Comparison                 |
 | ---------- | ---------- | ---- | -------- | -------------------------- |
-| 0-5        | x1         | x1   | 1mt      | Human                      |
-| 6-10       | x10        | x6   | 6mt      | Vehicle                    |
-| 11-15      | x100       | x60  | 60mt     | Fantastical, Superweapons. |
+| 0–5        | x1         | x1   | 1mt      | Human                      |
+| 6–10       | x10        | x6   | 6mt      | Vehicle                    |
+| 11–15      | x100       | x60  | 60mt     | Fantastical, Superweapons. |
 
 ### Larger Scales Acting on Smaller Scales
 
@@ -227,11 +225,11 @@ Cinematic games can have combat turn into a brawl for a brief moment before retu
 
 Referees should consider how extra turns impact the flow in the table. it is not a good idea to have a few players play while others simply watch.
 
-## Timeframe
+## Time Frames
 
-Some actions have a variable time to be completed, when the Referee wants to determine how long they would take they simple roll a timeframe. Remember, characters do not live their lives second by second as per the rules of the game.
+Some actions have a variable time to be completed, when the Referee wants to determine how long they would take they simple roll a time frame. Remember, characters do not live their lives second by second as per the rules of the game.
 
-| Timeframe    | Dice    | Time Unit |
+| Time frame   | Dice    | Time Unit |
 | ------------ | ------- | --------- |
 | Action Mode  | 1       | Second    |
 | Minute       | 1d6\*10 | Seconds   |
@@ -245,9 +243,9 @@ Some actions have a variable time to be completed, when the Referee wants to det
 | Half Year    | 1d6+1   | Months    |
 | Full Year    | 2d6+2   | Months    |
 
-### Taking more Time or Speeding Up
+### Taking More Time or Speeding Up
 
-Characters can choose to take more or less time when performing an action. You can move the timeframe required by 1 step above (speed up) or below (take longer) and adjust accordingly.
+Characters can choose to take more or less time when performing an action. You can move the time frame required by 1 step above (speed up) or below (take longer) and adjust accordingly.
 
 - Speed up: loose 2D.
 - Slow down: gain 2D.

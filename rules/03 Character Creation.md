@@ -4,24 +4,21 @@ parent: Rules
 nav_order: 3
 ---
 
-# Character Creation
-
 ## Table of Contents
 
-- [Character Creation](#character-creation)
-  - [Table of Contents](#table-of-contents)
-  - [Attribute, Skills, and Complexity](#attribute-skills-and-complexity)
-  - [Purchasing Primary Attributes](#purchasing-primary-attributes)
-  - [Calculating Action Mode Attributes](#calculating-action-mode-attributes)
-  - [Purchasing Skill](#purchasing-skill)
-    - [Skill Specializations](#skill-specializations)
-  - [Purchasing Complexity](#purchasing-complexity)
-  - [Acquiring SpecialFx](#acquiring-specialfx)
-  - [Character Improvement](#character-improvement)
-    - [Attribute Improvement](#attribute-improvement)
-    - [Skill Improvement](#skill-improvement)
-    - [Complexity Improvement](#complexity-improvement)
-    - [Evasion Improvement](#evasion-improvement)
+- [Table of Contents](#table-of-contents)
+- [Attribute, Skills, and Complexity](#attribute-skills-and-complexity)
+- [Purchasing Primary Attributes](#purchasing-primary-attributes)
+- [Calculating Action Mode Attributes](#calculating-action-mode-attributes)
+- [Purchasing Skill](#purchasing-skill)
+  - [Skill Specializations](#skill-specializations)
+- [Purchasing Complexity](#purchasing-complexity)
+- [Acquiring SpecialFx](#acquiring-specialfx)
+- [Character Improvement](#character-improvement)
+  - [Attribute Improvement](#attribute-improvement)
+  - [Skill Improvement](#skill-improvement)
+  - [Complexity Improvement](#complexity-improvement)
+  - [Evasion Improvement](#evasion-improvement)
 
 ## Attribute, Skills, and Complexity
 
@@ -81,7 +78,7 @@ After purchasing Primary Attributes, Calculate Action Attributes using their for
 
 | Character Attributes | Formula                                           |
 | -------------------- | ------------------------------------------------- |
-| BL                   | Match FIT Rating to the CON Table, get the weight |
+| DL                   | Match FIT Rating to the CON Table, get the weight |
 | EVA                  | Initial level defined by Referee                  |
 | INI                  | $4+AGI+CRE+SEN+INS$                               |
 

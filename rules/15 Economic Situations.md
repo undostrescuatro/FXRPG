@@ -4,8 +4,6 @@ parent: Rules
 nav_order: 15
 ---
 
-# Economic Situations
-
 ## Availability
 
 Use these rules when players are trying to purchase uncommon or restricted items.
@@ -47,7 +45,7 @@ Use the Degree to determine how long it the search takes.
 | Availability Threshold | Description                             |
 | ---------------------- | --------------------------------------- |
 | 1                      | Very common; anytime, anywhere          |
-| 2-4                    | Common; cam be found with little effort |
+| 2–4                    | Common; cam be found with little effort |
 | 5                      | Uncommon; may require some work to find |
 | 6                      | Hard to find                            |
 | 7                      | Very hard to find                       |

@@ -3,7 +3,6 @@ title: Equipment Situations
 parent: Rules
 nav_order: 16
 ---
-# Equipment Situations
 
 ## Equipment Modifiers
 
@@ -44,7 +43,7 @@ Work Points and Cost Table
 | Speed                       | $Lost Speed$      |      |
 | Maneuver                    | $2*Rating$        |      |
 | Fire Control                | $2*Rating$        |      |
-| ACC                         | 1 per rating lost |      |
+| Accuracy                    | 1 per rating lost |      |
 | AUX Equipment Destroyed     | $5$               |      |
 | Crew Compartment Failure    | $10$              |      |
 | Complete Structural Failure | $Size^2$          |      |

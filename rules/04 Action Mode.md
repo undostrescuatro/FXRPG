@@ -4,30 +4,27 @@ parent: Rules
 nav_order: 4
 ---
 
-# Action Mode
-
 ## Table of Contents
 
-- [Action Mode](#action-mode)
-  - [Table of Contents](#table-of-contents)
-  - [Entering Action Mode](#entering-action-mode)
-  - [Turn Time-Frames](#turn-time-frames)
-  - [Enabled and Disabled Participants](#enabled-and-disabled-participants)
-  - [Turn Order and Initiative](#turn-order-and-initiative)
-  - [Action Types](#action-types)
-  - [Free Actions](#free-actions)
-  - [Doing Nothing Action](#doing-nothing-action)
-  - [Take Time Action](#take-time-action)
-  - [Move Action](#move-action)
-  - [Aim Action](#aim-action)
-  - [Attack Action](#attack-action)
-  - [Feint Action](#feint-action)
-  - [Full Attack Action](#full-attack-action)
-  - [Full Defense Action](#full-defense-action)
-  - [Disabled Action](#disabled-action)
-  - [Modifying Your Actions](#modifying-your-actions)
-    - [Preparing Actions](#preparing-actions)
-    - [Waiting](#waiting)
+- [Table of Contents](#table-of-contents)
+- [Entering Action Mode](#entering-action-mode)
+- [Turn Time-Frames](#turn-time-frames)
+- [Enabled and Disabled Participants](#enabled-and-disabled-participants)
+- [Turn Order and Initiative](#turn-order-and-initiative)
+- [Action Types](#action-types)
+- [Free Actions](#free-actions)
+- [Doing Nothing Action](#doing-nothing-action)
+- [Take Time Action](#take-time-action)
+- [Move Action](#move-action)
+- [Aim Action](#aim-action)
+- [Attack Action](#attack-action)
+- [Feint Action](#feint-action)
+- [Full Attack Action](#full-attack-action)
+- [Full Defense Action](#full-defense-action)
+- [Disabled Action](#disabled-action)
+- [Modifying Your Actions](#modifying-your-actions)
+  - [Preparing Actions](#preparing-actions)
+  - [Waiting](#waiting)
 
 ## Entering Action Mode
 
@@ -40,7 +37,7 @@ An Action is any deliberate effort made by a player that requires their characte
 Action Mode unfolds on a personal Time-Frame, this means second by second. Each participant receives one turn to perform a single action. Once every participant has acted, one second of in-game time has passed.
 
 {: .note }
-Other Time-Frames may involve different time spans for a single turn.
+Other Time-Frames may involve different time durations for a single turn.
 
 ## Enabled and Disabled Participants
 
@@ -70,12 +67,12 @@ Alternative methods of rolling initiative can be found on the Special Situations
 
 During Action Mode, every choice a character makes is expressed as an Action. Each action is defined by four aspects:
 
-| Aspects              | Details                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------- |
-| **Enabled Defense**  | Your Evasion and Skills used to Deflect or Block Attacks                                     |
-| **Enabled Attack**   | Any offensive Skill, such as Striking, Grappling, Throwing, and Weapon Skills                |
-| **Alloted Movement** | The distance you can move as part of the action. Mounted characters use the mount's movement |
-| **Adjustment**       | A small change in position, roughly 1 meter or a change in posture.                          |
+| Aspects               | Details                                                                                      |
+| --------------------- | -------------------------------------------------------------------------------------------- |
+| **Enabled Defense**   | Your Evasion and Skills used to Deflect or Block Attacks                                     |
+| **Enabled Attack**    | Any offensive Skill, such as Striking, Grappling, Throwing, and Weapon Skills                |
+| **Allotted Movement** | The distance you can move as part of the action. Mounted characters use the mount's movement |
+| **Adjustment**        | A small change in position, roughly 1 meter or a change in posture.                          |
 
 You are considered to be performing your chosen action until your next turn. For example, if you made a Full Attack Action (which reduces defense), the penalty applies until you choose a new action.
 

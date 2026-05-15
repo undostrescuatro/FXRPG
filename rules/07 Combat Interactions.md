@@ -4,65 +4,62 @@ parent: Rules
 nav_order: 7
 ---
 
-# Combat Interactions
-
 ## Table of Contents
 
-- [Combat Interactions](#combat-interactions)
-  - [Table of Contents](#table-of-contents)
-  - [Projectiles](#projectiles)
-  - [Attacks](#attacks)
-  - [Defenses](#defenses)
-    - [Evading](#evading)
-    - [Blocking](#blocking)
-      - [Blocking Unarmed](#blocking-unarmed)
-    - [Deflecting](#deflecting)
-      - [Deflecting Unarmed](#deflecting-unarmed)
-    - [Defending with Improvised Objects](#defending-with-improvised-objects)
-  - [Enabled Defenses Special Options](#enabled-defenses-special-options)
-    - [Spotdodge](#spotdodge)
-    - [Dropdown](#dropdown)
-    - [Body-Guarding](#body-guarding)
-  - [Targeting Attacks](#targeting-attacks)
-    - [Target Size Modifiers](#target-size-modifiers)
-    - [Targets with Larger Size Rating](#targets-with-larger-size-rating)
-  - [Targeting Vitals](#targeting-vitals)
-  - [Targeting Held Objects](#targeting-held-objects)
-  - [To Hit](#to-hit)
-  - [Attacks in Personal or Restricted Spaces](#attacks-in-personal-or-restricted-spaces)
-  - [Close Combat Attacks](#close-combat-attacks)
-    - [Close Combat Attack Modifiers](#close-combat-attack-modifiers)
-    - [Missing and Fumbles in Close Combat](#missing-and-fumbles-in-close-combat)
-    - [Close Combat Stealth Attacks](#close-combat-stealth-attacks)
-    - [Close Combat Base Distance](#close-combat-base-distance)
-    - [Striking Unarmed](#striking-unarmed)
-    - [Grappling](#grappling)
-    - [Grappling Targeting](#grappling-targeting)
-    - [Actions During Grapple](#actions-during-grapple)
-  - [Ranged Attacks](#ranged-attacks)
-    - [Distance Modifiers](#distance-modifiers)
-    - [Displacement Modifiers](#displacement-modifiers)
-    - [Missing in Ranged Combat](#missing-in-ranged-combat)
-    - [Fumbles in Ranged Combat](#fumbles-in-ranged-combat)
-    - [Ranged Stealth Attacks](#ranged-stealth-attacks)
-    - [Indirect Fire](#indirect-fire)
-    - [Rate of Fire](#rate-of-fire)
-    - [Non Automatic Weapons](#non-automatic-weapons)
-      - [Multifire](#multifire)
-    - [Automatic Weapons](#automatic-weapons)
-    - [Automatic Fire Options](#automatic-fire-options)
-      - [Burst Fire](#burst-fire)
-      - [Walking Fire](#walking-fire)
-      - [Saturation Fire](#saturation-fire)
-      - [Antimissile Fire](#antimissile-fire)
-  - [Electronic Warfare](#electronic-warfare)
-    - [Requirements](#requirements)
-    - [Electronic Attack Measures](#electronic-attack-measures)
-      - [Jam Communications](#jam-communications)
-      - [Sensor Degradation](#sensor-degradation)
-    - [Electronic Defense Measures](#electronic-defense-measures)
-      - [Counteract EAM](#counteract-eam)
-      - [Missile Spoofing](#missile-spoofing)
+- [Table of Contents](#table-of-contents)
+- [Projectiles](#projectiles)
+- [Attacks](#attacks)
+- [Defenses](#defenses)
+  - [Evading](#evading)
+  - [Blocking](#blocking)
+    - [Blocking Unarmed](#blocking-unarmed)
+  - [Deflecting](#deflecting)
+    - [Deflecting Unarmed](#deflecting-unarmed)
+  - [Defending with Improvised Objects](#defending-with-improvised-objects)
+- [Enabled Defenses Special Options](#enabled-defenses-special-options)
+  - [Spotdodge](#spotdodge)
+  - [Dropdown](#dropdown)
+  - [Body-Guarding](#body-guarding)
+- [Targeting Attacks](#targeting-attacks)
+  - [Target Size Modifiers](#target-size-modifiers)
+  - [Targets with Larger Size Rating](#targets-with-larger-size-rating)
+- [Targeting Vitals](#targeting-vitals)
+- [Targeting Held Objects](#targeting-held-objects)
+- [To Hit](#to-hit)
+- [Attacks in Personal or Restricted Spaces](#attacks-in-personal-or-restricted-spaces)
+- [Close Combat Attacks](#close-combat-attacks)
+  - [Close Combat Attack Modifiers](#close-combat-attack-modifiers)
+  - [Missing and Fumbles in Close Combat](#missing-and-fumbles-in-close-combat)
+  - [Close Combat Stealth Attacks](#close-combat-stealth-attacks)
+  - [Close Combat Base Distance](#close-combat-base-distance)
+  - [Striking Unarmed](#striking-unarmed)
+  - [Grappling](#grappling)
+  - [Grappling Targeting](#grappling-targeting)
+  - [Actions During Grapple](#actions-during-grapple)
+- [Ranged Attacks](#ranged-attacks)
+  - [Distance Modifiers](#distance-modifiers)
+  - [Displacement Modifiers](#displacement-modifiers)
+  - [Missing in Ranged Combat](#missing-in-ranged-combat)
+  - [Fumbles in Ranged Combat](#fumbles-in-ranged-combat)
+  - [Ranged Stealth Attacks](#ranged-stealth-attacks)
+  - [Indirect Fire](#indirect-fire)
+  - [Rate of Fire](#rate-of-fire)
+  - [Non Automatic Weapons](#non-automatic-weapons)
+    - [Multifire](#multifire)
+  - [Automatic Weapons](#automatic-weapons)
+  - [Automatic Fire Options](#automatic-fire-options)
+    - [Burst Fire](#burst-fire)
+    - [Walking Fire](#walking-fire)
+    - [Saturation Fire](#saturation-fire)
+    - [Antimissile Fire](#antimissile-fire)
+- [Electronic Warfare](#electronic-warfare)
+  - [Requirements](#requirements)
+  - [Electronic Attack Measures](#electronic-attack-measures)
+    - [Jam Communications](#jam-communications)
+    - [Sensor Degradation](#sensor-degradation)
+  - [Electronic Defense Measures](#electronic-defense-measures)
+    - [Counteract EAM](#counteract-eam)
+    - [Missile Spoofing](#missile-spoofing)
 
 ## Projectiles
 
@@ -125,7 +122,7 @@ Results:
 
 You may block unarmed using a free hand or limb with your Striking or Grappling Skill.
 
-- Success: Forces the attacker to hit your limb instead of their intended target, The blocking target has a Disabled defense but add your DoS to the total, then compare it again against the original attack. Risky, but sometimes better than taking a hit to a vital part.
+- Success: Forces the attacker to hit your limb instead of their target, The blocking target has a Disabled defense but add your DoS to the total, then compare it again against the original attack. Risky, but sometimes better than taking a hit to a vital part.
 - Failure: lets the attack pass through.
 
 ### Deflecting
@@ -155,7 +152,7 @@ You can perform these options as part of any Enabled Defense.
 
 A Spotdodge is a quickstep to evade or reposition during close combat.
 
-- use an Adjustment to move to your flank or rear.
+- Use an Adjustment to move to your flank or rear.
 - Gain +1 to Block, Deflect, or Evade against one Attack this turn.
 - You remain within the attacker's reach for the duration of their attacks.
 - If you can't move (no space or restrained), you can't Spotdodge.
@@ -265,7 +262,7 @@ Close Combat is fluid and full of movement, small positional adjustments rarely 
 
 ### Missing and Fumbles in Close Combat
 
-Missing is of little consequence. Experienced fighters are used to recovering from failed swings and thrusts without loosing balance. Fumbling when Attacking or Defending causes the opponent to get a Free Attack (as they overextend or loose footing).
+Missing is of little consequence. Experienced fighters are used to recovering from a failed swing or thrust without loosing balance. Fumbling when Attacking or Defending causes the opponent to get a Free Attack (as they overextend or loose footing).
 
 ### Close Combat Stealth Attacks
 
@@ -291,18 +288,18 @@ A character can use an Adjustment as part of their action to adjust the reach of
 Weapons with a Base Distance smaller than 1, are listed with either minimum or maximum distance of 0.
 
 - Minimum BD 0-Y: The weapon can be used inside the target's Personal Space.
-- Maximum BD 0-0: The weapon can only be used inside the target's Personal Space.
+- Maximum BD 0–0: The weapon can only be used inside the target's Personal Space.
 
 ### Striking Unarmed
 
 Striking functions as an Enabled Attack Skill performed with hands, feet, or limbs.
 
 - The Enabled Attack uses the Striking Skill.
-- The Base Distance is (BD 0-1).
+- The Base Distance is (BD 0–1).
 
 If you Strike an armored area with an unarmed attack, you risk injuring yourself. If your attack succeeds, apply the following formula.
 
-Damage = $ 'Target AR'\*MoS $
+Damage = $ 'Target AR'\*DoS $
 
 This damage is applied to the attacking limb, resolved normally.
 
@@ -311,7 +308,7 @@ This damage is applied to the attacking limb, resolved normally.
 Grappling functions as an Enabled Attack Skill that involves grabbing and restraining your target.
 
 - The Enabled Attack uses the Grappling Skill.
-- The Base Distance is (BD 0-1).
+- The Base Distance is (BD 0–1).
 - The Attacker must have at least one free hand, or grabbing appendage.
 - Attacking a prone, sitting, or kneeling target; Requires that your posture allows it, at the Referee's discretion.
 - The Defender can use the Agility Attribute as an Enabled Defense.
@@ -545,7 +542,7 @@ Those Attempting Beat the EAM must:
 
 - Make a CRE Electromagnetic Engineering Skill Test.
 - Target one Active EAM.
-- If you beat the EAM Threshold, the EAM is ignored within your EW Suite's range for a number of turns equal to the MoS.
+- If you beat the EAM Threshold, the EAM is ignored within your EW Suite's range for a number of turns equal to the DoS.
 
 #### Missile Spoofing
 

@@ -13,17 +13,17 @@ nav_order: 1
 - Slings: for ranged weapons that use centrifugal swinging as part of their use
 - Pneumatic: for ranged weapons that use air pressure as part of their use
 
-### Balistic Weapons
+### Ballistic Weapons
 
 - Rifle
 - Pistol
 - Shotgun
 - Machine Gun
-- Sub Machine Gun
+- Submachine Gun
 
 ### Close Combat Weapons
 
-- Balanced: for balanced weapons, generally blades that are meant to be swung and thrusted around.
+- Balanced: for balanced weapons, generally blades that are meant to be swung and thrust around.
 - Flexible: for weapons that have connected segments as part of their construction.
 - Heavy: for weapons that rely on heavy impacts to do damage.
 - Precision: for weapons relying on thrust and accurate hits to do damage.
