@@ -4,68 +4,65 @@ parent: Appendix
 nav_order: 5
 ---
 
-# Equipment SpecialFx
-
 Equipment SpecialFx are what differentiate a gun from a missile launcher or a laser. Some SpecialFx have an associated value, powerful SpecialFx have higher values, while debilitating SpecialFx have a negative value. Some SpecialFx cause no damage, but if they are combined with others that do they will.
 
 ## Table of Contents
 
-- [Equipment SpecialFx](#equipment-specialfx)
-  - [Table of Contents](#table-of-contents)
-  - [Auxiliary Equipment SpecialFx](#auxiliary-equipment-specialfx)
-    - [Positive Auxiliary SpecialFx](#positive-auxiliary-specialfx)
-      - [Searchlight](#searchlight)
-      - [Illumination](#illumination)
-      - [Concealed](#concealed)
-      - [Entangling](#entangling)
-      - [Fire-Fighting](#fire-fighting)
-      - [Paint](#paint)
-      - [Shield](#shield)
-      - [Smoke](#smoke)
-      - [Target Designator](#target-designator)
-      - [Winch](#winch)
-      - [Launcher](#launcher)
-      - [Remote](#remote)
-    - [Negative Auxiliary Equipment SpecialFx](#negative-auxiliary-equipment-specialfx)
-      - [Fuse](#fuse)
-  - [Ranged Weapon SpecialFx](#ranged-weapon-specialfx)
-    - [Positive Ranged Weapon SpecialFx](#positive-ranged-weapon-specialfx)
-      - [Bipod / Tripod](#bipod--tripod)
-      - [Laser Sights](#laser-sights)
-      - [Scopes](#scopes)
-      - [Silencer](#silencer)
-  - [Melee Weapons SpecialFx](#melee-weapons-specialfx)
-    - [Positive Melee Weapon SpecialFx](#positive-melee-weapon-specialfx)
-      - [Fencing Weapon](#fencing-weapon)
-      - [Flails](#flails)
-  - [Weapon Qualities SpecialFx](#weapon-qualities-specialfx)
-    - [Positive Weapon Qualities](#positive-weapon-qualities)
-      - [Adhesive](#adhesive)
-      - [Target Size X](#target-size-x)
-      - [Aerosol](#aerosol)
-      - [Antimissile](#antimissile)
-      - [Anti-Structure](#anti-structure)
-      - [Area Effect](#area-effect)
-      - [Explosive](#explosive)
-      - [Armor-Piercing](#armor-piercing)
-      - [Energy-Tracking](#energy-tracking)
-      - [Guided](#guided)
-      - [Elemental](#elemental)
-      - [Indirect Fire](#indirect-fire)
-      - [Liquid](#liquid)
-      - [Persistent](#persistent)
-      - [Seeking](#seeking)
-      - [Smart](#smart)
-      - [Wide Angle](#wide-angle)
-    - [Negative Weapon Qualities](#negative-weapon-qualities)
-      - [Location-Specific](#location-specific)
-      - [Attenuating Damage](#attenuating-damage)
-      - [Fitness Requirement](#fitness-requirement)
-      - [HEAT Seeking](#heat-seeking)
-      - [Cumbersome](#cumbersome)
-      - [Minimum Range](#minimum-range)
-      - [Nonlethal](#nonlethal)
-      - [Unbalanced](#unbalanced)
+- [Table of Contents](#table-of-contents)
+- [Auxiliary Equipment SpecialFx](#auxiliary-equipment-specialfx)
+  - [Positive Auxiliary SpecialFx](#positive-auxiliary-specialfx)
+    - [Searchlight](#searchlight)
+    - [Illumination](#illumination)
+    - [Concealed](#concealed)
+    - [Entangling](#entangling)
+    - [Fire-Fighting](#fire-fighting)
+    - [Paint](#paint)
+    - [Shield](#shield)
+    - [Smoke](#smoke)
+    - [Target Designator](#target-designator)
+    - [Winch](#winch)
+    - [Launcher](#launcher)
+    - [Remote](#remote)
+  - [Negative Auxiliary Equipment SpecialFx](#negative-auxiliary-equipment-specialfx)
+    - [Fuse](#fuse)
+- [Ranged Weapon SpecialFx](#ranged-weapon-specialfx)
+  - [Positive Ranged Weapon SpecialFx](#positive-ranged-weapon-specialfx)
+    - [Bipod / Tripod](#bipod--tripod)
+    - [Laser Sights](#laser-sights)
+    - [Scopes](#scopes)
+    - [Silencer](#silencer)
+- [Melee Weapons SpecialFx](#melee-weapons-specialfx)
+  - [Positive Melee Weapon SpecialFx](#positive-melee-weapon-specialfx)
+    - [Fencing Weapon](#fencing-weapon)
+    - [Flexible Weapon](#flexible-weapon)
+- [Weapon Qualities SpecialFx](#weapon-qualities-specialfx)
+  - [Positive Weapon Qualities](#positive-weapon-qualities)
+    - [Aerosol](#aerosol)
+    - [Adhesive](#adhesive)
+    - [Anti-Missile](#anti-missile)
+    - [Anti-Structure](#anti-structure)
+    - [Area Effect](#area-effect)
+    - [Armor-Piercing](#armor-piercing)
+    - [Energy-Tracking](#energy-tracking)
+    - [Explosive](#explosive)
+    - [Guided](#guided)
+    - [Hazard Exposure](#hazard-exposure)
+    - [Indirect Fire](#indirect-fire)
+    - [Liquid](#liquid)
+    - [Persistent](#persistent)
+    - [Seeking](#seeking)
+    - [Smart](#smart)
+    - [Target Size X](#target-size-x)
+    - [Wide Angle](#wide-angle)
+  - [Negative Weapon Qualities](#negative-weapon-qualities)
+    - [Location-Specific](#location-specific)
+    - [Attenuating Damage](#attenuating-damage)
+    - [Fitness Requirement](#fitness-requirement)
+    - [HEAT Seeking](#heat-seeking)
+    - [Cumbersome](#cumbersome)
+    - [Minimum Range](#minimum-range)
+    - [Nonlethal](#nonlethal)
+    - [Unbalanced](#unbalanced)
 
 ## Auxiliary Equipment SpecialFx
 
@@ -75,7 +72,7 @@ Equipment SpecialFx are what differentiate a gun from a missile launcher or a la
 
 Mounted illumination Equipment for night operations. Turning it on and off takes 1 Take Time Action.
 
-Illuminates the fire arc as daylight. Rating Grants 100m of usable illumination.
+Illuminates the fire arc as daylight. Rating Grants 10m of usable illumination.
 
 Cost= Rating
 
@@ -243,34 +240,19 @@ $Cost=2$
 
 The weapon Gains +1D when deflecting and +1D if you do a spotdodge as part of your deflection.
 
-Fencing weapons can’t parry flails.
+Fencing weapons can’t parry Flexible Weapons.
 
 $Cost = 2$
 
-#### Flails
+#### Flexible Weapon
 
-Targets attacked by flails receive a -1D penalty to their block or deflection, a shield receives no penalty to their block or deflection, and fencing weapons can’t parry flails.
+Targets attacked by Flexible Weapons receive a -1D penalty to their block or deflection. A shield receives no penalty to their block or deflection. Flexible weapons cannot be parried by Fencing weapons, Flexible weapons can adjust their reach without expending take time actions.
 
 $Cost = 3$
 
 ## Weapon Qualities SpecialFx
 
 ### Positive Weapon Qualities
-
-#### Adhesive
-
-Adhesive systems stick to the target before acting. Optionally it can be purchased to detach with a Take Time Action. The Attack Stays attached for a number of turns equal to the Rating.
-
-To detach an adhesive Equipment by the defender, an Enabled Defense test is made versus the attacker's 4+MOS of his attack
-
-$Cost= 2*Rating$
-$Cost= 4$ for the detaching ability.
-
-#### Target Size X
-
-The Equipment is specially designed to affect different sized targets. Targeting rules uses the equipment size instead of the wielder size. Rating = the difference of the wielder size and the target size (always positive)
-
-$Cost= 1*Rating$
 
 #### Aerosol
 
@@ -282,7 +264,16 @@ The Equipment discharges small particles.
 
 $Cost= 2$
 
-#### Antimissile
+#### Adhesive
+
+Adhesive systems stick to the target before acting. Optionally it can be purchased to detach with a Take Time Action. The Attack Stays attached for a number of turns equal to the Rating.
+
+To detach an adhesive Equipment by the defender, an Enabled Defense test is made versus the attacker's 4+MOS of his attack
+
+$Cost= 2*Rating$
+$Cost= 4$ for the detaching ability.
+
+#### Anti-Missile
 
 The Equipment can do the Antimissile even if it is not an Automatic weapon. Their Rating represents the Available RoF to use by the weapon.
 
@@ -300,6 +291,20 @@ The Equipment affects an area. This turns the Base Rating into the Area of Effec
 
 $Cost= 5+Rating$
 
+#### Armor-Piercing
+
+The Equipment is highly efficient penetrating armor.
+
+- Successful Attacks Reduce the Armor Value of the target by the rating value of the SpecialFx. This reduction applies only to the attack. Armor damage occurs as normal. Armor cannot be reduced below 0.
+
+$Cost=1.5*Rating$
+
+#### Energy-Tracking
+
+The Equipment Gains +1D to Attacks against Targets that have used Sensors or Communication.
+
+$Cost=1$
+
 #### Explosive
 
 Explosives attacks don't require rolls, They also Must have an Area Effect SpecialFx. The Explosion Threshold is defined by the area in which the defender is located when the explosive goes off. Each defender must roll their defense accordingly.
@@ -315,20 +320,6 @@ If an Explosive with the Fuse SpecialFx is thrown at the Target to activate on I
 
 $Cost = 4$
 
-#### Armor-Piercing
-
-The Equipment is highly efficient penetrating armor.
-
-- Successful Attacks Reduce the Armor Value of the target by the rating value of the SpecialFx. This reduction applies only to the attack. Armor damage occurs as normal. Armor cannot be reduced below 0.
-
-$Cost=1.5*Rating$
-
-#### Energy-Tracking
-
-The Equipment Gains +1D to Attacks against Targets that have used Sensors or Communication.
-
-$Cost=1$
-
 #### Guided
 
 Guided systems correct during flight, and can use targeting information supplied by a forward observer.
@@ -338,9 +329,9 @@ Guided systems correct during flight, and can use targeting information supplied
 
 $Cost=2$
 
-#### Elemental
+#### Hazard Exposure
 
-Elemental equipment ignite, cool, or electrocute their targets. They do not do damage normally, they cause an elemental effect of Intensity equal to (MoS + xDR). The effect only last 1 second unless mixed with the persistent SpecialFx. Continuous firing is counted towards the amount of seconds exposed to the elemental source.
+Hazard Exposure equipment ignite, cool, or electrocute their targets. They do not do damage normally, they cause a Hazard Exposure of the respective element with an intensity equal to the rating.
 
 $Cost=2$
 
@@ -386,6 +377,12 @@ The equipment can operate by itself.
 - It gains an exclusive action for itself.
 
 $Cost= 8+ 2*Rating$
+
+#### Target Size X
+
+The Equipment is specially designed to affect different sized targets. Targeting rules uses the equipment size instead of the wielder size. Rating = the difference of the wielder size and the target size (always positive)
+
+$Cost= 1*Rating$
 
 #### Wide Angle
 
@@ -450,6 +447,6 @@ $Cost= -10$
 
 #### Unbalanced
 
-Unbalanced weapons must be 'set' after each attack.
+Unbalanced weapons loose their 'ready' status when they miss and the roll is equal or less than the rating.
 
-$Cost= -5$
+$Cost= Rating^2$
