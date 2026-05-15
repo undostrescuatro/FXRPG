@@ -90,15 +90,15 @@ During the Transition:
 
 ## Towing Capacity
 
-Machines follow the same principles as character for pulling and dragging. The value of their Basic lift differs depending on their Movement type.
+Machines follow the same principles as character for pulling and dragging. The value of their Deadlift differs depending on their Movement type.
 
-- Ground: Basic Lift = Mass.
-- Atmospheric: Basic Lift = Mass\*0.5.
+- Ground: Deadlift = Mass.
+- Atmospheric: Deadlift = Mass\*0.5.
 - Space: Loaded Thrust = (Spaceship Mass \* MP)/(Spaceship Mass + Cargo Mass)
 
 Cargo must fit within the machine, or use some equipment to connect it to the machine.
 
-Space has no basic lift since space has no drag. The limitations of towing are purely based on thrust to gain speed.
+Space has uses no Deadlift since space has no drag. The limitations of towing are purely based on thrust to gain speed.
 
 ### Aquatic Movement
 

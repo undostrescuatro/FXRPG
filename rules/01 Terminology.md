@@ -212,7 +212,7 @@ Action Mode attributes are used in situations of threat and harm. They behave ac
 | Character Attributes | Acronym | Description                                                  |
 | -------------------- | ------- | ------------------------------------------------------------ |
 | Action Penalty       | AP      | Penalties caused by damage                                   |
-| Basic Lift           | BL      | Basic Dead-Lift capacity                                     |
+| Deadlift             | BL      | Basic Dead-Lift capacity                                     |
 | Evasion              | EVA     | Predicting attacks and moving accordingly                    |
 | Initiative           | INI     | Speed of reaction and adjustment to unforeseen circumstances |
 

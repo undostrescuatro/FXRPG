@@ -45,7 +45,6 @@ nav_order: 7
     - [Missing in Ranged Combat](#missing-in-ranged-combat)
     - [Fumbles in Ranged Combat](#fumbles-in-ranged-combat)
     - [Ranged Stealth Attacks](#ranged-stealth-attacks)
-    - [Throwing Weapons](#throwing-weapons)
     - [Indirect Fire](#indirect-fire)
     - [Rate of Fire](#rate-of-fire)
     - [Non Automatic Weapons](#non-automatic-weapons)
@@ -406,13 +405,6 @@ Successful Stealth Attacks in Ranged Combat are made against a target without re
 
 {: .note }
 This methods ensures the Attacker has the training to shoot without being seen, as well as beating the natural senses of the Defender. Making Stealth Attacks hard to master, while keeping it to a Single Test.
-
-### Throwing Weapons
-
-Thrown weapons use the Throwing rules with these considerations:
-
-- Do not calculate Base Distance, use the BD listed on the weapon.
-- Do not calculate Damage Rating, use the xDR listed on the weapon.
 
 ### Indirect Fire
 

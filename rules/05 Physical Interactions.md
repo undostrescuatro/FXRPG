@@ -686,27 +686,27 @@ When the time limit expires. Your character gains 1 fatigue per second of drowni
 
 ## Lifting, Dragging, and Carrying Capacity
 
-A character's physical carrying ability is based on their Basic Lift, derived from their Fitness Attribute Modifier FIT using the Constitution Attribute Table CON. Use the FIT modifier and find the equivalent weight as shown on the CON table. For example, a character with a +2 CON has a basic lift of 90kg. Use the following table to determine specific lifting and movement capabilities:
+A character's physical carrying ability is based on their Deadlift, derived from their Fitness Attribute Modifier FIT using the Constitution Attribute Table CON. Use the FIT modifier and find the equivalent weight as shown on the CON table. For example, a character with a +2 CON has a Deadlift of 90kg. Use the following table to determine specific lifting and movement capabilities:
 
-| Movement           | Capacity         | Description                                                           |
-| ------------------ | ---------------- | --------------------------------------------------------------------- |
-| Dead-lift          | $Basic Lift$     | Amount you can lift off the ground and hold without moving            |
-| Grab               | $0.4*Basic Lift$ | Amount you can lift off the ground move about                         |
-| Push (bench press) | $0.4*Basic Lift$ | Amount you can push over your chest when laying down                  |
-| Overhead Press     | $0.3*Basic Lift$ | Amount you can lift over your head                                    |
-| One-handed curl    | $0.1*Basic Lift$ | Amount you can pick with a single hand and raise up to your shoulders |
-| Two-handed curl    | $0.2*Basic Lift$ | Amount you can pick with a single hand and raise up to your shoulders |
+| Movement           | Capacity       | Description                                                           |
+| ------------------ | -------------- | --------------------------------------------------------------------- |
+| Dead-lift          | $Deadlift$     | Amount you can lift off the ground and hold without moving            |
+| Grab               | $0.4*Deadlift$ | Amount you can lift off the ground move about                         |
+| Push (bench press) | $0.4*Deadlift$ | Amount you can push over your chest when laying down                  |
+| Overhead Press     | $0.3*Deadlift$ | Amount you can lift over your head                                    |
+| One-handed curl    | $0.1*Deadlift$ | Amount you can pick with a single hand and raise up to your shoulders |
+| Two-handed curl    | $0.2*Deadlift$ | Amount you can pick with a single hand and raise up to your shoulders |
 
 ### Encumbrance
 
 Encumbrance represents the total load distributed across a character's body.
 
-| Carrying Capacity           | Encumbrance Effect             |
-| --------------------------- | ------------------------------ |
-| $0$ to $0.5*Basic Lift$     | No Penalty                     |
-| $0.51$ to $0.75*Basic Lift$ | Can't move faster than jogging |
-| $0.76$ to $Basic Lift$      | Can't move faster than walk    |
-| Above $Basic Lift$          | Can't Walk                     |
+| Carrying Capacity         | Encumbrance Effect             |
+| ------------------------- | ------------------------------ |
+| $0$ to $0.5*Deadlift$     | No Penalty                     |
+| $0.51$ to $0.75*Deadlift$ | Can't move faster than jogging |
+| $0.76$ to $Deadlift$      | Can't move faster than walk    |
+| Above $Deadlift$          | Can't Walk                     |
 
 ### Bulk Rating Encumbrance
 
@@ -740,7 +740,7 @@ During Combat:
 - Picking objects up to your curling weight requires the Take Time Action.
 - Heavier objects require two Take Time Actions. One to get in position and one for the movement.
 - To lift an unwilling character, they must first be pinned using the Grappling rules. They can attempt to break free afterward.
-- You can shove objects weighing up to your Basic Lift if you have sufficient space to move.
+- You can shove objects weighing up to your Deadlift if you have sufficient space to move.
 
 ## Throwing & Catching
 
@@ -773,7 +773,7 @@ This assumes a popper projectile (e.g., a stone, not a feather).
 Base throwing range:
 
 - Weight: minimum 1kg (for calculation purposes).
-- Base Range = 0.1 \* Basic Lift/Weight (in meters).
+- Base Range = 0.1 \* Deadlift/Weight (in meters).
 
 Damage Multiplier:
 
