@@ -1,9 +1,8 @@
 ---
-title: Weapons
+title: Weapons -> Ranged
 parent: Gear
-nav_order: 2
+nav_order: 3
 ---
-# Weapons
 
 ## Modern Weapons
 
