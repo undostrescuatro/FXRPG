@@ -4,7 +4,7 @@ parent: Appendix
 nav_order: 3
 ---
 
-# Behavioral SpecialFx
+## Behavioral SpecialFx
 
 Behavioral SpecialFx are a set of rules meant to alter the behavior of a character by providing them with a goal to accomplish in order to represent behaviors that are outside of the control of a character's rationale. Ex: fear of death, manias, OCD, and even strong convictions.
 
@@ -73,6 +73,8 @@ Mundane humans are affected by The stress of witnessing the suffering and death 
 - To lose this Stress you must purchase a Behavioral SpecialFx with a value equal to the amount of stress to be removed.
 - The SpecialFx must be relevant to the circumstances that made the character gain the Stress.
 
+## Biological SpecialFx
+
 ### Adrenaline Rush (Rating)
 
 Adrenaline rushes trough your body when taking damage. Delay the penalties of wounds by a number of seconds equal to the Rating.
@@ -80,3 +82,11 @@ Adrenaline rushes trough your body when taking damage. Delay the penalties of wo
 ### Unbalanced Handling
 
 Swinging or Trusting the equipment makes the user loose their grip. They must spend the Rating in Take Time Actions to reaffirm their grip.
+
+### Gunslinger
+
+You can take the aim action witout drawing your weapon, You take a dice penalty equal to the Bulk of the weapon at the moment of shooting. All other restrictions apply as normal.
+
+### Relative Size
+
+Your character has a size that is smaller than the reference size but not enough to be in the next category. Relative size only goes from -5 to +5 and represents a percentage of the reference size. For example, a character with a relative size of -3 has a size that is 70% of the reference size or (-30%). Whenever there is an opposed roll against characters of relative size. compare the number. if equal they interact as normal. Smaller modifiers act as if they were 1 size smaller when aiming bodyparts that are not the torso.
