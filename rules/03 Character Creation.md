@@ -43,7 +43,7 @@ The number of starting points depends on the tone of the Chronicle and the Refer
 
 | Cinematic Type   | ATP | EXP | EVA |
 | ---------------- | --- | --- | --- |
-| Player Character | 50  | 90  | 3   |
+| Player Character | 50  | 100 | 3   |
 | Average NPC      | 10  | 40  | 1   |
 | Major NPC        | 50  | 150 | 3   |
 
