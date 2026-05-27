@@ -11,7 +11,8 @@ nav_order: 12
 - [Constitution Afflictions](#constitution-afflictions)
 - [Focus Afflictions](#focus-afflictions)
 - [Instinct Afflictions](#instinct-afflictions)
-- [Addiction](#addiction)
+- [Creating an Affliction](#creating-an-affliction)
+  - [Addictions](#addictions)
 - [Dependency Tests](#dependency-tests)
 - [Aging](#aging)
 - [Example Afflictions](#example-afflictions)
@@ -20,61 +21,88 @@ nav_order: 12
   - [Overheating](#overheating)
   - [Random Shutdown](#random-shutdown)
 
-Sometimes internal or external elements impair how a character or machine functions. In FxRPG, these conditions are called Afflictions.
-
-Afflictions represent gradual or persistent effects that deteriorate an entity's physical or mental state over time. They are resolved through Attribute Tests.
-
-- **Rating**: The Threshold of the Test required to resist or recover from the Affliction.
-- **Onset**: The time it takes for symptoms or effects to appear.
-- **Effect**: The consequence of a failed test.
-- **Interval**: The time that must pass before testing for the Affliction again.
+Sometimes internal or external elements impair how a character or machine functions. In FxRPG, these conditions are called Afflictions, these represent gradual or persistent effects that deteriorate a character or machine over time. They are resolved through Attribute Tests, or a special roll for machines.
 
 Afflictions can affect any Attribute, each category represents a different type of strain or corruption on the character.
 
 ## Fitness Afflictions
 
-Afflictions to Fitness (FIT) represent the limits of conditioning, These include natural strength, Applying forces, exhaustion, overexertion, and physical boundaries that a person experiences during strenuous situations.
+Test the limits of conditioning, These include natural strength, Applying forces, exhaustion, overexertion, and physical boundaries that a person experiences during strenuous situations.
 
 ## Constitution Afflictions
 
-Afflictions to Constitution (CON) represent internal deterioration caused by starvation, toxin, diseases, or chemical agents.
-
-In magical cases Some curses and spells Afflict a character's Constitution.
+Test internal deterioration caused by starvation, toxin, diseases, or chemical agents.
 
 ## Focus Afflictions
 
-Afflictions to Focus (FOC) test a character's self control and mental conditioning. They cover addictions, compulsions, or impulses that a character struggles to resist. Focus Afflictions generally represent the mind's failure to maintain control over bodily or habitual urges.
+Test a character's self control and mental conditioning. They cover addictions, compulsions, or impulses that a character struggles to resist. Focus Afflictions generally represent the mind's failure to maintain control over bodily or habitual urges.
 
 ## Instinct Afflictions
 
-Afflictions to Instincts (INS) alter emotional stability and the primal side of human behavior. They include fear, rage, euphoria or magical compulsions that alter the mood and reactions.
+Test emotional stability and the primal side of human behavior. They include fear, rage, euphoria or magical compulsions that alter the mood and reactions.
 
 Drugs enchantments and mental shocks often target Instinct.
 
-## Addiction
+## Creating an Affliction
 
-Addiction is a Focus or Instinct Affliction that compels a character to seek a substance or behavior despite negative consequences. While primarily psychological, addiction can easily have physical effects over time.
+Afflictions are made using the following characteristics:
 
-Whenever an addicted character is presented with an opportunity to indulge:
+- **Trigger**: The Circumstance that causes the affliction to become relevant to the chronicle.
+- **Rating**: The Threshold of the Test required to resist or recover from the Affliction.
+- **Onset**: The time it takes for symptoms or effects to appear.
+- **Effect**: The consequence of Success, Failure, and Fumbles.
+- **Interval**: The time that must pass before testing for the Affliction again.
+- **Recovery**: The conditions needed for removing the affliction if possible.
 
-- Make the relevant Test against the Addiction's Rating to resist.
-- Success: You can safely avoid indulging.
+### Addictions
+
+An addiction is a type of affliction that focuses on compulsive behavior that may or may not cause physical distress.
+
+The following are the common characteristics of an affliction:
+
+**Triggers**: Triggers can be things like: drugs, food, medicine, and money. Situations like: crowds, falling, dancing. or Sensations, like: pain, love, appreciation, or fame.
+
+| Rating | Description                                                                 |
+| ------ | --------------------------------------------------------------------------- |
+| 0      | Healed Addiction                                                            |
+| 1      | Medicine that causes addiction because it is written in the tiniest letters |
+| 2      | Medicine that requires observation from the doctor                          |
+| 3      | Medicine that requires prescription and is illegal to consume without it    |
+| 4      | Drugs                                                                       |
+| 5      | Hard Drugs                                                                  |
+| 6      | Drugs avoided even by regular consumers                                     |
+| 7      | Components or magic impossible to resist by regular humans                  |
+| 8      | Components or magic of higher level                                         |
+| 9      | Components or magic of epic level                                           |
+| 10     | Mind controlling substance                                                  |
+
+**Onset**: To determine an onset simply consider a period of time where the character is affected aware that the symptoms are starting to surface but is not affected mechanically. Depending on the severity of the affliction this may cause immediate changes or minor inconveniences. Generally addictions have low onsets because the trigger is the thing they already want.
+
+**Effect**:
+
+- Success: You can behave as normal.
 - Failure: Allows refusal to indulge but they gain Stress equal to their Degree of Failure (DoF)
 - Fumble: A Fumble counts as a DoF of 10.
 
-If the source of the addiction is presented again after a period equal to the interval has passed, he must take another test.
+**Interval**: for gameplay purposes it is best to avoid having short intervals like daily though these can exist. The player has to be aware it will become a heavy burden on the autonomy of the character. On the opposite side it can be a strong motivator for their actions.
 
-Avoiding indulgence for a number of intervals equal to the Addiction's rating, The Addiction is considered partially cured. Lower the Addiction Rating by 1 and double the interval times. If the character manages the Addiction until the rating reaches 0, the dependency is cured.
+**Recovery**:
 
-Stress cause by the addiction can only be removed indulging in the addiction, otherwise this form of stress cannot be healed. And serves as the main reason a character relapses.
+Avoiding indulgence for a number of intervals equal to the Addiction's rating causes the affliction to Lower the Rating by 1 and double the interval times. If the character manages the Addiction until the rating reaches 0, y it is cured.
+
+Stress caused by the addiction can only be removed indulging in the addiction, otherwise this form of stress cannot be healed. And serves as the main reason a character relapses.
 
 ## Dependency Tests
 
-Dependency is a Constitution or Fitness Affliction where a character must regularly consume or perform an action to maintain bodily function or avoid withdrawal and ailments.
+Dependency Afflictions focus on physical attributes a character must regularly consume or perform an action to maintain bodily function or avoid withdrawal and ailments.
 
-Whenever a dependent character misses an interval.
+**Trigger**: Dependency triggers can be as simple as missing a medicine, or a specific set of actions like exertion yourself or drinking alcohol.
 
-- Make the relevant Test against the Affliction Rating.
+**Rating**: Ratings tend to be low if the medicine can be skipped or if the condition is mild but it can also be very high if it is a life threatening condition.
+
+**Onset**: These are quite variable and unique to the condition and how it is expressed
+**Effect**:
+
 - Success: Minor side effects, (no game effects).
 - Failure: Add MoF to the character's Fatigue.
 - Fumbles: counts as a MoF 10.
@@ -90,9 +118,13 @@ On a Trauma Test caused by Fatigue:
 
 These wounds remain and only start their healing process if the character engages in the substance they are dependent on.
 
-Avoiding intake for a number of intervals equal to the Dependency's rating, The Dependency is considered partially cured. Lower the Dependency Rating by 1 and double the interval times. If the character manages the Dependency until the rating reaches 0, the dependency is cured.
+**Interval**: Generally medical conditions require daily medicine intake, but the game master should consider the availability of said medicine when assigning a dependency and how it affects the character's gameplay.
 
-Certain dependencies representing medical conditions cannot be cured.
+**Recovery**:
+
+As a general rule avoiding intake for a number of intervals equal to the Dependency's rating. Lowers the Dependency Rating by 1 and doubles the interval time. If the character manages the Dependency until the rating reaches 0, the dependency is cured.
+
+Special dependency can represent diseases that cannot be healed have no recovery process. Others have longer recovery periods or require the character to meed a condition like loosing weight or managing their blood sugar.
 
 ## Aging
 
