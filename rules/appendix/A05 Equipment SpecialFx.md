@@ -55,6 +55,7 @@ Equipment SpecialFx are what differentiate a gun from a missile launcher or a la
     - [Target Size X](#target-size-x)
     - [Wide Angle](#wide-angle)
   - [Negative Weapon Qualities](#negative-weapon-qualities)
+    - [Brittle](#brittle)
     - [Location-Specific](#location-specific)
     - [Attenuating Damage](#attenuating-damage)
     - [Fitness Requirement](#fitness-requirement)
@@ -394,6 +395,10 @@ $Cost= 15$; 180 degrees
 $Cost= 30$; 360 degrees
 
 ### Negative Weapon Qualities
+
+#### Brittle
+
+The weapon breaks on a fumble roll.
 
 #### Location-Specific
 
