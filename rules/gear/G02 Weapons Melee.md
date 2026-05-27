@@ -30,13 +30,6 @@ Generally tools are not meant to be used as weapons, as such even though they ar
 - Switch Blade: Small Knife, Price\*1.2, SpecialFx [Add concealable()]
 - Wakizashi: Short Sword,
 
-### Futuristic Balanced Weapons
-
-Monoknife +9xDM, high damage, shatters on a fumble.
-Monosword, +18xDM, high damage, shatters on a fumble.
-Vibroknife +9xDM, high damage, requires batteries.
-Vibrosword, +20xDM, high damage, requires batteries.
-
 ## Heavy Weapons
 
 | Name           | CPX | xDR | BD  | BLK | Wgt. | Avail. | Price | SpecialFx               |
@@ -61,18 +54,9 @@ Vibrosword, +20xDM, high damage, requires batteries.
 - Scimitar: Long Machete,
 - Warhammer: Short Club,
 
-### Futuristic Heavy Weapons
-
-Vibromachete +15xDM, high damage, requires batteries.
-Vibroaxe +20xDM, high damage, requires batteries.
-Stun Baton +10xDM, high damage, Stuns on hit.
-Ripper +11, slash
-
 ## Flexible Weapons
 
 Weapons with Articulated striking sections.
-
-Flexible W.
 
 | Name                | CPX | xDR | BD  | BLK | Wgt. | Avail. | Price | SpecialFx                       |
 | ------------------- | --- | --- | --- | --- | ---- | ------ | ----- | ------------------------------- |
@@ -87,10 +71,6 @@ Flexible W.
 
 - Nunchaku: Short Flail
 
-### Futuristic Flexible Weapons
-
-Monofilament Whip +9xDM, high damage, reach, armor piercing, on fumble Evade self attack Threshold DoF.
-
 ## Precision Weapons
 
 | Name            | CPX | xDR | BD  | BLK | Wgt. | Avail. | Price | SpecialFx                                |
@@ -103,11 +83,7 @@ Monofilament Whip +9xDM, high damage, reach, armor piercing, on fumble Evade sel
 | Sai             |     | +4  | 0–1 | 1   | 0.8  |        |       | Dm.( Pierce) Fencing W.                  |
 | Gladius         |     | +6  | 0–1 | 2   | 0.7  |        |       | Dm.( Pierce, Slash)                      |
 
-Parrying Dagger
-
-### Futuristic Precision Weapons
-
-Taser +0xDM, Stuns on hit.
+- Parrying Dagger:
 
 ## Reach Weapons
 
@@ -146,4 +122,11 @@ Taser +0xDM, Stuns on hit.
 
 ### Futuristic Unarmed Weapons
 
-- Stun Glove: +10xDM, high damage, Harsh Exposure Electric (2)
+## Weapon Modifications
+
+### Futuristic Modifications
+
+- Monoedge: Add +5 to Damage Multiplier, SpecialFx [Add Brittle].
+- Vibroedge: Add +4 to Damage Multiplier when ammunition is spent, Ammunition 10 Reload Rating.
+- Electric Stun: SpecialFx [Add Harsh Environment Exposure Electric (2) ]
+- Monofilament: SpecialFx [Add armor piercing(6)].
