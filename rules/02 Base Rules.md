@@ -261,11 +261,12 @@ A Personal Action Test compares a dice roll to a fixed Threshold. They usually r
 | 8         | Only the Best  | Needs high skill, talent, and a favorable situation.           |
 | 10        | Impossible     | Achievable only through exceptional means                      |
 
-Considerations:
+{: .note}
 
-- Threshold 4 is the average threshold commonly seen during play.
-- Threshold 7+ are nearly impossible for an average character ( all Attributes at 0 Rating) unless aided by bonuses or Edge dice.
-- Consider the context when setting Thresholds. How difficult is the task for an average human? If your players are special let them be special do not make a challenge harder just because your characters are stronger, let them be special and save the higher thresholds for epic circumstances.
+> - Threshold 4 is the average threshold commonly seen during play.
+> - Threshold 7+ are nearly impossible for an average character ( all Attributes at 0 Rating) unless aided by bonuses or Edge dice.
+> - Consider the context when setting Thresholds. How difficult is the task for an average human? If your players are special let them be special. Do not make a challenge harder just because your characters are stronger, let them be special and save the higher thresholds for epic circumstances.
+> - Threshold 10 requires a character to roll the highest possible number of the dice, and have at least a +4 modifier on the dice roll gained trough attributes, circumstances and eploding dice. if you set this threshold instead of telling the player that the task is imposible you are honor bound to let them suceed if they accomplish it.
 
 ## Opposed Action Test
 
