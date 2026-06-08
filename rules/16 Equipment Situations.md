@@ -15,6 +15,10 @@ Some Skills rely heavily on tools or equipment, the following table shows how th
 | Basic      | 0             | 0             |
 | Good       | +1            | 1.2           |
 
+## Armor Deterioration
+
+Armor can deteriorate after receiving attacks. Subtract an AR equivalent of DoS-1, if the attack caused a damage effect subtract 1 extra point of armor rating.
+
 ## Repair
 
 Repairs are handled using the appropriate Skill.
