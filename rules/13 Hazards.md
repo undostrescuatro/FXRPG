@@ -12,6 +12,7 @@ nav_order: 13
 - [Cover](#cover)
 - [Soft Exposure](#soft-exposure)
 - [Harsh Exposure (Fire, Freeze, Chemical, Electricity, and High Pressure)](#harsh-exposure-fire-freeze-chemical-electricity-and-high-pressure)
+- [Ignition](#ignition)
   - [🔥 Fire Exposure](#-fire-exposure)
   - [❄️ Freeze Exposure](#️-freeze-exposure)
   - [☣️ Chemical Exposure](#️-chemical-exposure)
@@ -121,6 +122,28 @@ Each turn of exposure counts as a separate Attack with the following attributes:
 In case no wound is produced by the attack, the character is aware of the danger and is free to choose whether to move away from the source or remain in contact.
 
 Critical wounds can instantly kill the characters as per the regular rules. If they survive then use the described effect.
+
+## Ignition
+
+Many hazards can turn into fire hazards when heat is applied to them. For a source to ignite it must incur in Hash Exposure (fire) with the following conditions:
+
+- Above its Intensity rating for sources like Freeze or Chemicals.
+- Armor rating for equipment.
+
+Double the Rating if the material is made to be hard to combust or halve it if it is easy.
+
+The time of exposure required depends on how quickly the material catches fire:
+
+- Fast:
+- Medium:
+- Slow:
+
+To ignite a material:
+
+- Determine the time of ignition.
+- Check for the Fire exposure every round.
+- Every time the exposure surpass the rating tick the timer down until it reaches 0.
+- The material becomes a fire of an intensity equal to the rating it had.
 
 ### 🔥 Fire Exposure
 
