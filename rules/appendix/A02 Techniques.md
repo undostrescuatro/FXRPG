@@ -88,7 +88,7 @@ Perform an Enabled Attack with your Grappling Skill.
 
 A choke hold that cut off blood to the brain.
 
-- Success: Target is treated as holding their breath during heavy activity. Reduce the remaining time by the MoS of the Attacker.
+- Success: Target is treated as holding their breath during heavy activity. Reduce the remaining time by the DoS of the Attacker.
 - Failure: The Grapple is broken.
 - Tie: The Grapple continues.
 - Fumbles: if the Attacker has a Degree of Failure then the Defender can make a free Takedown Attempt.
