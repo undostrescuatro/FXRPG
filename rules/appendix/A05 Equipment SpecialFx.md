@@ -30,7 +30,7 @@ Equipment SpecialFx are what differentiate a gun from a missile launcher or a la
     - [Bipod / Tripod](#bipod--tripod)
     - [Laser Sights](#laser-sights)
     - [Scopes](#scopes)
-    - [Silencer](#silencer)
+    - [Silenced](#silenced)
 - [Melee Weapons SpecialFx](#melee-weapons-specialfx)
   - [Positive Melee Weapon SpecialFx](#positive-melee-weapon-specialfx)
     - [Fencing Weapon](#fencing-weapon)
@@ -38,12 +38,12 @@ Equipment SpecialFx are what differentiate a gun from a missile launcher or a la
 - [Weapon Qualities SpecialFx](#weapon-qualities-specialfx)
   - [Positive Weapon Qualities](#positive-weapon-qualities)
     - [Aerosol](#aerosol)
-    - [Adhesive](#adhesive)
     - [Anti-Missile](#anti-missile)
     - [Anti-Structure](#anti-structure)
     - [Area Effect](#area-effect)
-    - [Armor-Piercing](#armor-piercing)
-    - [Energy-Tracking](#energy-tracking)
+    - [Armor Piercing](#armor-piercing)
+    - [Embedded](#embedded)
+    - [Energy Tracking](#energy-tracking)
     - [Explosive](#explosive)
     - [Guided](#guided)
     - [Hazard Exposure](#hazard-exposure)
@@ -61,6 +61,7 @@ Equipment SpecialFx are what differentiate a gun from a missile launcher or a la
     - [Fitness Requirement](#fitness-requirement)
     - [HEAT Seeking](#heat-seeking)
     - [Cumbersome](#cumbersome)
+    - [Fueled](#fueled)
     - [Minimum Range](#minimum-range)
     - [Nonlethal](#nonlethal)
     - [Unbalanced](#unbalanced)
@@ -82,7 +83,7 @@ Cost= Rating
 The equipment releases an intense burst of light.
 
 - Make an Enabled Attack.
-- Success: Defender is Blinded by a number of turns equal to the MoS.
+- Success: Defender is Blinded by a number of turns equal to the DoS.
 - Sensor Dependent SpecialFx is Immune to this Attack.
 
 #### Concealed
@@ -110,7 +111,7 @@ $Cost=Rating$ for ranged weapons.
 
 #### Fire-Fighting
 
-Dispenses Fire-fighting compounds that cancel 1 turn of Fire intensity equal to the Rating plus MoS of a Target. Constant use towards putting out a fire is an Effort Test with an Effort equal to the Fire Intensity minus The Rating. Use the MoS of the Attack unmodified.
+Dispenses Fire-fighting compounds that cancel 1 turn of Fire intensity equal to the Rating plus DoS of a Target. Constant use towards putting out a fire is an Effort Test with an Effort equal to the Fire Intensity minus The Rating. Use the DoS of the Attack unmodified.
 
 $Cost=2*Rating$
 
@@ -224,7 +225,7 @@ Scopes are made with a distance in mind.
 
 $Cost=4$
 
-#### Silencer
+#### Silenced
 
 Sound muffler for weapons.
 
@@ -265,15 +266,6 @@ The Equipment discharges small particles.
 
 $Cost= 2$
 
-#### Adhesive
-
-Adhesive systems stick to the target before acting. Optionally it can be purchased to detach with a Take Time Action. The Attack Stays attached for a number of turns equal to the Rating.
-
-To detach an adhesive Equipment by the defender, an Enabled Defense test is made versus the attacker's 4+MOS of his attack
-
-$Cost= 2*Rating$
-$Cost= 4$ for the detaching ability.
-
 #### Anti-Missile
 
 The Equipment can do the Antimissile even if it is not an Automatic weapon. Their Rating represents the Available RoF to use by the weapon.
@@ -292,7 +284,7 @@ The Equipment affects an area. This turns the Base Rating into the Area of Effec
 
 $Cost= 5+Rating$
 
-#### Armor-Piercing
+#### Armor Piercing
 
 The Equipment is highly efficient penetrating armor.
 
@@ -300,7 +292,21 @@ The Equipment is highly efficient penetrating armor.
 
 $Cost=1.5*Rating$
 
-#### Energy-Tracking
+#### Embedded
+
+The equipment embeds itself or its munition into the target. After a successful attack. Removing it requires a take time action with and a test with a threshold of Rating+DoS of the successful attack that caused the SpecialFx. Removing the embedded piece without a medical skill causes an attack of Threshold 4 defended with a Constitution Attribute roll.
+
+- Equipment that embeds itself into the target connects the attacker and the defender trough a flexible connection. The connection is built to resit pulling but can be cut. Cable AR can be purchased.
+- Equipment that embeds itself into the target can also purchase the ability to detach itself with a take time action from the attacker.
+- Embedded equipment with the Explosive SpecialFx causes the target of the explosion to be considered to have a Disabled Defense.
+- This special effect can have a negative rating to represent munition that is easy to remove like police stun guns. If the total threshold after DoS is reduced to 0 all that is needed to remove the embedded munition is 1 take time action.
+
+$Cost= (Rating)^2$ for weapons that embed themselves.
+$Cost= 4$ to allow attacker detaching.
+$Cost= AR $ to give armor to the cable.
+$Cost= (Rating+4)^2$ for weapons that shoot munition that embeds.
+
+#### Energy Tracking
 
 The Equipment Gains +1D to Attacks against Targets that have used Sensors or Communication.
 
@@ -317,7 +323,7 @@ Explosives attacks don't require rolls, They also Must have an Area Effect Speci
 | Long     | 3         |
 | Far      | 2         |
 
-If an Explosive with the Fuse SpecialFx is thrown at the Target to activate on Impact, a successful attack adds the MoS to the explosive's defense roll threshold for the target only.
+If an Explosive with the Fuse SpecialFx is thrown at the Target to activate on Impact, a successful attack adds the Degree of Success to the explosive's threshold for the target only.
 
 $Cost = 4$
 
@@ -438,6 +444,16 @@ The Equipment, slows the wilder Top Speed by 1 range per Rating.
 
 $ Cost = 4\*Rating$ Max 4.
 
+#### Fueled
+
+The equipment, requires a source to power its function. For example, pneumatic weapons.
+
+- Number of uses = the number of times it can be used before recharging.
+- Recharge time = the number of rounds it takes to get a full charge.
+- Normally, Fueled equipment can be partially charged, Halve the cost if the equipment must be fully charged before use.
+
+$ Cost = Number of Uses / Recharge time $ Rounded to nearest number, Minimum 1.
+
 #### Minimum Range
 
 The equipment is unable to affect a target at a distance defined by the Rating.
@@ -446,7 +462,7 @@ $Cost= -2*Rating$
 
 #### Nonlethal
 
-Nonlethal knocks out characters without killing them, The attack uses the xDR of the weapon as a fatigue effect, This fatigue is not added to the character's fatigue, but the MoS of the attack is.
+Nonlethal knocks out characters without killing them, The attack uses the xDR of the weapon as a fatigue effect, This fatigue is not added to the character's fatigue, but the DoS of the attack is.
 
 $Cost= -10$
 
