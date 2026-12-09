@@ -34,10 +34,14 @@ math: katex
 
 ## When to Ask for a Test
 
-Only ask for a test when the outcome truly matters, such as:
+A Test is a point of tension in the game. Participants stopped narrating their actions and turned to the rules to find out what should be happening, do not ask for tests lightly, only do so when it adds or relieves tension in the game.
 
-- When success or failure is uncertain.
-- When performance over time affects the result of a task.
+Examples:
+
+When the outcome truly matters, such as:
+
+- For important actions where the uncertainty of the test creates tension.
+- When Success or Failure introduces a change in the narrative.
 
 Do not roll in the following cases:
 
@@ -48,8 +52,6 @@ Examples:
 
 - Crossing the street requires no roll, but chasing a target through heavy traffic does.
 - Fixing your car at home does not need a roll, repairing it for a mission does.
-
-As a general rule, only ask for a test when it adds or relieve tension in the game.
 
 ### Acting and Reacting Characters
 
@@ -111,7 +113,7 @@ The following table helps contextualize the quality of the action based on the D
 | +3     | Impressive Success | Yes, And. | Memorable achievement.       |
 
 {: .note }
-Narrative results are merely a guideline for opening chances of improvised consequences during gameplay. Results with a "But" add a consequence opposite to their result (success with consequences, failure with a respite). Results with an "And" add a consequence of the same type as the result (double Success/Failure).
+Narrative results are merely a guideline for opening chances of improvised consequences during game-play. Results with a "But" add a consequence opposite to their result (success with complications, failures with a respite). Results with an "And" add a consequence of the same type as the result (double Success/Failure).
 
 ## Using Your Edge Dice
 
@@ -166,7 +168,7 @@ Testing an Attribute measures a character's natural instinctive reaction. Meanin
 To perform an Attribute Test:
 
 - Use the Core Test Rules.
-- The number of Dice equals to 2D.
+- The number of Dice equals to 1D.
 - Add the relevant Attribute Rating.
 
 {: .note }
@@ -266,7 +268,7 @@ A Personal Action Test compares a dice roll to a fixed Threshold. They usually r
 > - Threshold 4 is the average threshold commonly seen during play.
 > - Threshold 7+ are nearly impossible for an average character ( all Attributes at 0 Rating) unless aided by bonuses or Edge dice.
 > - Consider the context when setting Thresholds. How difficult is the task for an average human? If your players are special let them be special. Do not make a challenge harder just because your characters are stronger, let them be special and save the higher thresholds for epic circumstances.
-> - Threshold 10 requires a character to roll the highest possible number of the dice, and have at least a +4 modifier on the dice roll gained trough attributes, circumstances and eploding dice. if you set this threshold instead of telling the player that the task is imposible you are honor bound to let them suceed if they accomplish it.
+> - Threshold 10 requires a character to roll the highest possible number of the dice, and have at least a +4 modifier on the dice roll gained trough attributes, circumstances and exploding dice. if you set this threshold instead of telling the player that the task is impossible you are honor bound to let them succeed if they accomplish it.
 
 ## Opposed Action Test
 
